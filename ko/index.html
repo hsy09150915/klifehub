@@ -22,9 +22,14 @@ h2{font-size:1.55rem;margin-bottom:10px}
 .hero h1{font-size:2rem;max-width:720px;margin-bottom:26px}
 .hero p{color:var(--sub);max-width:600px;margin:0 0 26px}
 .hero p.ask{color:var(--brand);margin:0 0 50px}
-.search{position:relative;max-width:480px}
-.search::before{content:"";position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f5f5b' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-4-4'/%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none}
-.search input{width:100%;padding:11px 16px 11px 46px;border:1.5px solid var(--line);border-radius:999px;font-size:1rem;background:var(--card);color:var(--fg)}
+.search{position:relative;max-width:480px;display:flex;align-items:center;gap:8px}
+.sbtn{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--brand);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.sbtn svg{width:22px;height:22px}
+.sbtn:hover,.sbtn:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search input{display:none;flex:1;min-width:0}
+.search.open input{display:block}
+.search.open .sbtn{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search input{width:100%;padding:11px 16px;border:1.5px solid var(--line);border-radius:999px;font-size:1rem;background:var(--card);color:var(--fg)}
 .search input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
 #results{max-width:480px;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);display:none;overflow:hidden}
 #results.on{display:block}
@@ -118,6 +123,7 @@ footer{padding-bottom:84px}
     <span id="pathhome"></span>
     <nav class="path" id="path" aria-label="지금 어느 단계인가요?"></nav>
     <div class="search">
+      <button type="button" class="sbtn" id="sbtn" aria-label="글 검색 열기" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
       <input id="q" type="search" placeholder="글 검색" aria-label="글 검색" autocomplete="off">
     </div>
     <div id="results" role="listbox"></div>
@@ -278,6 +284,12 @@ $("#q").addEventListener("input",function(e){
 (function(){var mq=window.matchMedia("(min-width:1160px)"),p=document.getElementById("path"),h=document.getElementById("pathhome"),t=document.getElementById("pcpath");
 function place(){if(mq.matches){t.appendChild(p)}else{h.parentNode.insertBefore(p,h.nextSibling)}}
 place();if(mq.addEventListener)mq.addEventListener("change",place);else mq.addListener(place)})();
+/* 돋보기를 누르면 검색창이 열림 */
+(function(){var w=document.querySelector(".search"),b=document.getElementById("sbtn"),q=document.getElementById("q"),r=document.getElementById("results");
+function set(o){w.classList.toggle("open",o);b.setAttribute("aria-expanded",o?"true":"false");if(o){q.focus()}else{q.value="";r.className="";r.innerHTML=""}}
+b.addEventListener("click",function(){set(!w.classList.contains("open"))});
+q.addEventListener("keydown",function(e){if(e.key==="Escape"){set(false);b.focus()}});
+})();
 </script>
 </body>
 </html>
