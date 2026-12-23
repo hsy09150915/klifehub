@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>K-Life Hub | Plain-English guides to living in Korea</title>
+<meta name="description" content="Plain-English guides for foreigners living in Korea: finding a home, signing a lease, moving, and settling in. Every guide shows its official sources and the date it was last checked.">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--fg:#1d2328;--sub:#5b6670;--line:#e3e0d8;--brand:#1f5f5b;--brand-d:#174845;--soft:#e8f1ef;--warm:#f4efe4;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg);line-height:1.65;font-size:1.0625rem;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h1,h2,h3{line-height:1.25;margin:0}
+h2{font-size:1.55rem;margin-bottom:10px}
+.lead{color:var(--sub);margin:0 0 28px;max-width:640px}
+
+/* header */
+.travel{flex:0 0 auto;white-space:nowrap;text-decoration:none;font-size:.9rem;font-weight:700;color:var(--brand);padding:8px 4px;border-bottom:2px solid transparent}
+.travel:hover{border-bottom-color:currentColor}
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;min-height:60px}
+.logo{font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--brand);white-space:nowrap}
+.logo small{font-weight:600;color:var(--sub);margin-left:4px}
+nav.pc{display:none;gap:4px;margin-left:12px;flex:1}
+nav.pc a{padding:8px 8px;border-radius:999px;text-decoration:none;font-size:.92rem;white-space:nowrap}
+nav.pc a:hover{background:var(--soft)}
+.sp{flex:1}
+
+/* hero */
+.hero{padding:44px 0 44px;background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hero h1{font-size:2rem;max-width:720px;margin-bottom:26px}
+.hero p{color:var(--sub);max-width:600px;margin:0 0 26px}
+.hero p.ask{color:var(--brand);margin:0 0 50px}
+.search{position:relative;max-width:640px}
+.search input{width:100%;padding:16px 18px 16px 18px;border:1.5px solid var(--line);border-radius:var(--r);font-size:1rem;background:var(--card);color:var(--fg)}
+.search input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+#results{max-width:640px;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);display:none;overflow:hidden}
+#results.on{display:block}
+#results a{display:block;padding:13px 16px;border-bottom:1px solid var(--line);text-decoration:none}
+#results a:last-child{border-bottom:0}
+#results small{display:block;color:var(--sub)}
+#results .none{padding:14px 16px;color:var(--sub)}
+
+/* situation cards */
+.cards{display:grid;gap:18px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.card .n{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:800;font-size:.9rem;margin-bottom:12px}
+.card h3{font-size:1.15rem;margin-bottom:6px}
+.card p{margin:0 0 14px;color:var(--sub);font-size:.95rem}
+.card ul{list-style:none;margin:0;padding:0}
+.card li{border-top:1px solid var(--line)}
+.card li a{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 0;text-decoration:none;font-size:.97rem}
+.card li a:hover{color:var(--brand)}
+.tag{flex:0 0 auto;font-size:.72rem;background:var(--warm);color:#7a6a3a;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.more{margin-top:12px;border:0;background:none;color:var(--brand);font-weight:700;cursor:pointer;padding:8px 0;font-size:.95rem}
+.card li.extra{display:none}
+.card li.grp{border-top:0;font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.02em;padding:14px 0 2px}
+.card li.grp:first-child{padding-top:4px}
+.card.open li.extra{display:block}
+
+/* popular */
+.pop{display:grid;gap:18px;grid-template-columns:1fr}
+.pop a{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;text-decoration:none;display:block}
+.pop a:hover{border-color:var(--brand)}
+.pop b{display:block;font-size:1.08rem;margin:8px 0 6px}
+.pop span.k{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.02em}
+.pop p{margin:0;color:var(--sub);font-size:.95rem}
+
+/* footer */
+footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
+footer h4{margin:0 0 12px;color:#fff;font-size:.95rem}
+footer .cols{display:grid;gap:28px;grid-template-columns:1fr}
+footer a{display:block;color:#c9d3d1;text-decoration:none;padding:5px 0;font-size:.95rem}
+footer a:hover{color:#fff}
+footer .fine{margin-top:32px;padding-top:20px;border-top:1px solid #2b3b39;font-size:.85rem;color:#93a3a0}
+
+@media(min-width:720px){
+  .hero h1{font-size:2.6rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .pop{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:980px){.cards{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1160px){
+  nav.pc{display:flex}
+}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ask{font-size:1.05rem;font-weight:700;color:var(--brand);margin:0 0 22px}
+.path{display:flex;align-items:flex-start;max-width:720px;margin-bottom:34px}
+.chain{position:relative;flex:4;display:grid;grid-template-columns:repeat(4,1fr)}
+.vsep{align-self:stretch;border-left:2px solid #b9cfcb;margin:0 6px;min-height:80px}
+.path>.step{flex:1}
+.chain::before{content:"";position:absolute;top:clamp(22px,6.5vw,36px);left:12.5%;right:12.5%;border-top:2px dashed #b9cfcb;z-index:0}
+.step{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;text-align:center;padding:0 2px}
+.step .ic{position:relative;width:clamp(44px,13vw,72px);height:clamp(44px,13vw,72px);border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);display:flex;align-items:center;justify-content:center;transition:background .15s,color .15s}
+.step .ic svg{width:66%;height:66%}
+.step .ic i{position:absolute;top:-6px;right:-6px;width:20px;height:20px;border-radius:50%;background:var(--brand);color:#fff;font-style:normal;font-size:.7rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step b{font-size:.9rem;overflow-wrap:anywhere;line-height:1.25;white-space:normal}
+.step.tip .ic{border-style:dashed}
+.step:hover .ic,.step:focus-visible .ic{background:var(--brand);color:#fff}
+.step:hover .ic i,.step:focus-visible .ic i{background:#fff;color:var(--brand)}
+.card.flash{animation:fl 1.2s}
+@keyframes fl{0%{box-shadow:0 0 0 0 rgba(31,95,91,.5)}40%{box-shadow:0 0 0 8px rgba(31,95,91,.25)}100%{box-shadow:0 0 0 0 rgba(31,95,91,0)}}
+@media(min-width:720px){.hero h1{font-size:2.6rem}}
+@media(max-width:400px){.step b{font-size:.78rem}.step{padding:0 1px}}
+@media(max-width:360px){.bar{gap:8px}.travel{font-size:.82rem;padding:8px 2px}.logo{font-size:1.02rem}}
+@media(min-width:1160px) and (max-width:1320px){.bar{gap:10px}nav.pc{margin-left:6px}nav.pc a{padding:8px 5px;font-size:.86rem}.travel{font-size:.85rem}}
+@media(max-width:420px){.travel .x{display:none}}
+header .wrap{max-width:1240px}
+@media(max-width:340px){.logo{font-size:.92rem}.bar{gap:6px}}
+.totop{position:fixed;right:16px;bottom:16px;z-index:30;width:48px;height:48px;border-radius:50%;border:0;background:var(--brand);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--brand-d)}
+.totop svg{width:22px;height:22px}
+footer{padding-bottom:84px}
+</style>
+<link rel="canonical" href="https://www.klifehub.kr/en/">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" id="top" aria-label="K-Life Hub"><img src="../assets/img/logo.png" alt="K-Life Hub"></a>
+    <nav class="pc" id="pcnav" aria-label="Main"></nav>
+    <span class="sp"></span>
+    <a class="travel" href="https://k-rambles.com" target="_blank" rel="noopener">Travel<span class="x"> info</span> &#8599;</a>
+    <select class="lang" data-lang-page="home"></select>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <h1 class="sr">Plain-English guides to living in Korea, from finding a home to settling in.</h1>
+    <nav class="path" id="path" aria-label="Where are you in your housing journey?"></nav>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search, e.g. deposit or mover" aria-label="Search guides" autocomplete="off">
+    </div>
+    <div id="results" role="listbox"></div>
+  </div>
+</div>
+
+<section id="situations">
+  <div class="wrap">
+    <h2 style="margin-bottom:22px">Guides by situation</h2>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section id="popular" style="padding-top:8px">
+  <div class="wrap">
+    <h2>Start with these</h2>
+    <p class="lead">The guides that help you avoid the costliest mistakes first.</p>
+    <div class="pop" id="pop"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>About</h4>
+        <a href="#">About K-Life Hub</a>
+        <a href="#">How we check our sources</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="fine">K-Life Hub gives general information, not legal advice. Check the official sources linked in each guide before you decide.</div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<script src="../assets/site.js" data-root="../"></script>
+<script>
+/* ===== Single source of truth: every menu, card, search result and footer list reads this. =====
+   To add a guide or a situation, edit only this block. */
+var SITUATIONS=[
+ {id:"finding",name:"Finding a home",guides:[
+   {g:"Search",t:"How to find an English-friendly real estate agent",k:"agent broker realtor"},
+   {g:"Search",t:"Housing apps in Korea: what they do and where they fall short",k:"app zigbang dabang"},
+   {g:"Search",t:"Viewing checklist: what to check before you say yes",k:"viewing visit checklist"},
+   {g:"Search",t:"Your real monthly cost: deposit, rent, maintenance fee, agent fee",k:"cost budget fee deposit monthly rent"},
+   {g:"Search",t:"What to do when your deposit is short",k:"deposit short wolse"},
+   {g:"Search",t:"If a landlord refuses a foreign tenant",k:"refuse discrimination landlord"},
+   {g:"Contract",t:"How to read a property registry (deungi-bu)",k:"registry deungibu mortgage ownership",hot:1,hotk:"Before you pay",hotd:"Check who owns the home and what debts are on it before you hand over a deposit."},
+   {g:"Contract",t:"Reading your lease clause by clause",k:"lease contract clause terms"},
+   {g:"Contract",t:"Questions to ask before you sign",k:"questions sign contract"},
+   {g:"Contract",t:"Jeonse, wolse, banjeonse: what each lease type means",k:"jeonse wolse banjeonse types"},
+   {g:"Contract",t:"Renewals and rent increases",k:"renewal rent increase"},
+   {g:"Contract",t:"Deposit return guarantee and jeonse fraud warning signs",k:"guarantee fraud insurance hug"}]},
+ {id:"moving",name:"Moving soon",guides:[
+   {g:"",t:"Moving types compared: basic, semi-packing, full-packing",k:"mover types packing yongdal"},
+   {g:"",t:"How to get a quote without surprise fees",k:"quote estimate extra fee",hot:1,hotk:"Moving",hotd:"What to confirm in writing so the price on moving day matches the price you were quoted."},
+   {g:"",t:"How to check that a mover is licensed",k:"license permit insurance mover"},
+   {g:"",t:"Moving day checklist, including photos to take",k:"moving day checklist photo"},
+   {g:"",t:"If something is damaged or lost",k:"damage lost claim compensation"},
+   {g:"",t:"English-friendly movers in the Seoul area",k:"english mover seoul"}]},
+ {id:"settling",name:"Just moved in",guides:[
+   {g:"",t:"Report your new address within 15 days of moving in",k:"address report 15 days place of stay change alien registration jeonip",hot:1,hotk:"Deadline",hotd:"The step with a deadline and a fine. How to file it, where, and what it also protects."},
+   {g:"",t:"Getting a fixed date stamp to protect your deposit",k:"fixed date hwakjeong deposit protection"},
+   {g:"",t:"Talking to your landlord: example messages in English and Korean",k:"landlord message talk korean"}]},
+ {id:"leaving",name:"Leaving Korea",guides:[
+   {g:"",t:"When and how to give notice to your landlord",k:"notice move out landlord"},
+   {g:"",t:"Getting your deposit back",k:"deposit return refund"},
+   {g:"",t:"What to do with your belongings: sell, donate, dispose",k:"sell donate bulky waste furniture"},
+   {g:"",t:"Shipping things home",k:"ship abroad international"},
+   {g:"",t:"Cancellation checklist: phone, utilities, bank",k:"cancel phone bank utilities checklist"},
+   {g:"",t:"Restoration costs and the move-out inspection",k:"restoration repair move out inspection"}]},
+ {id:"life",name:"Daily life tips",tip:1,guides:[
+   {g:"Home life",t:"Sorting and recycling rules",k:"recycling sorting trash garbage"},
+   {g:"Home life",t:"What to do with food waste",k:"food waste"},
+   {g:"Home life",t:"Where to buy trash bags",k:"trash bag volume based"},
+   {g:"Home life",t:"How to report bulky waste",k:"bulky waste furniture"},
+   {g:"Home life",t:"How to read your maintenance fee bill",k:"maintenance fee bill statement"},
+   {g:"Home life",t:"Reading electricity, gas and water bills",k:"electricity gas water bill"},
+   {g:"Home life",t:"Setting up internet",k:"internet wifi setup"},
+   {g:"Apps and shopping",t:"How to use Danggeun (Karrot)",k:"danggeun karrot secondhand"},
+   {g:"Apps and shopping",t:"Online shopping in Korea",k:"online shopping coupang order"},
+   {g:"Apps and shopping",t:"Using delivery apps",k:"delivery app order"},
+   {g:"Apps and shopping",t:"Receiving parcels",k:"parcel delivery pickup"},
+   {g:"Neighborhood",t:"Public help lines for foreign residents (1345, 1372)",k:"help line 1345 1372 support"},
+   {g:"Neighborhood",t:"Using a hospital or pharmacy",k:"hospital pharmacy clinic"}]}
+];
+
+var $=function(s){return document.querySelector(s)};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+
+/* menus */
+$("#pcnav").innerHTML=SITUATIONS.map(function(s){return '<a href="#'+s.id+'">'+esc(s.name)+'</a>'}).join("");
+
+/* situation cards (first 3 guides visible, rest expand; group labels shown when a situation has groups) */
+$("#cards").innerHTML=SITUATIONS.map(function(s,i){
+  var li="",last=null;
+  s.guides.forEach(function(g,j){
+    var ex=j>=3?' extra':'';
+    if(g.g&&g.g!==last){li+='<li class="grp'+ex+'">'+esc(g.g)+'</li>';last=g.g}
+    li+='<li class="'+ex.trim()+'"><a href="#"><span>'+esc(g.t)+'</span><span class="tag">Coming soon</span></a></li>';
+  });
+  var more=s.guides.length>3?'<button class="more" type="button" data-n="'+s.guides.length+'" aria-expanded="false">Show all '+s.guides.length+' guides</button>':'';
+  var badge=s.tip?'&#9733;':((i+1));
+  return '<div class="card" id="'+s.id+'"><span class="n">'+badge+'</span><h3>'+esc(s.name)+'</h3><ul>'+li+'</ul>'+more+'</div>';
+}).join("");
+document.querySelectorAll(".more").forEach(function(b){
+  b.addEventListener("click",function(){
+    var c=b.parentNode,open=c.classList.toggle("open");
+    b.setAttribute("aria-expanded",open);
+    b.textContent=open?"Show fewer":"Show all "+b.dataset.n+" guides";
+  });
+});
+
+/* hero path: one icon per situation, in order */
+var ICONS={
+ finding:'<path d="M3 12l7-6 7 6v7H3z"/><circle cx="16" cy="15" r="4"/><path d="M19 18l3 3"/>',
+ moving:'<path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>',
+ settling:'<path d="M3 11l9-7 9 7v9H3z"/><path d="M8 14l3 3 5-6"/>',
+ leaving:'<path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/>',
+ life:'<path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/><path d="M19.1 5.4l2.25-1.3"/><path d="M14.8 1.8l.9-2.45"/><path d="M9.2 1.8l-.9-2.45"/><path d="M4.9 5.4L2.65 4.1"/>'};
+var SHORT={finding:"Find a home",moving:"Moving",settling:"Settling in",leaving:"Leaving Korea",life:"Daily life tips"};
+function stepHtml(s,badge,extra){
+  return '<a class="step'+extra+'" href="#'+s.id+'" data-t="'+s.id+'"><span class="ic"><svg viewBox="'+(s.id==="life"?"-1 -2 26 26":"0 0 24 24")+'" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[s.id]+'</svg>'+(badge?'<i>'+badge+'</i>':'')+'</span><b>'+esc(SHORT[s.id])+'</b></a>';
+}
+var chain=SITUATIONS.filter(function(s){return !s.tip}).map(function(s,i){return stepHtml(s,"","")}).join("");
+var tips=SITUATIONS.filter(function(s){return s.tip}).map(function(s){return stepHtml(s,""," tip")}).join("");
+$("#path").innerHTML='<div class="chain">'+chain+'</div><span class="vsep" aria-hidden="true"></span>'+tips;
+$("#path").addEventListener("click",function(e){
+  var a=e.target.closest(".step");if(!a)return;
+  var c=document.getElementById(a.dataset.t);if(c){c.classList.remove("flash");void c.offsetWidth;c.classList.add("flash")}
+});
+
+/* popular: guides flagged hot */
+var hot=[];SITUATIONS.forEach(function(s){s.guides.forEach(function(g){if(g.hot)hot.push(g)})});
+$("#pop").innerHTML=hot.slice(0,3).map(function(g){
+  return '<a href="#"><span class="k">'+esc(g.hotk)+'</span><b>'+esc(g.t)+'</b><p>'+esc(g.hotd)+'</p></a>';
+}).join("");
+
+/* search */
+var all=[];SITUATIONS.forEach(function(s){s.guides.forEach(function(g){all.push({t:g.t,k:g.k,s:s.name})})});
+$("#q").addEventListener("input",function(e){
+  var v=e.target.value.trim().toLowerCase(),box=$("#results");
+  if(v.length<2){box.className="";box.innerHTML="";return}
+  var hit=all.filter(function(g){return (g.t+" "+g.k).toLowerCase().indexOf(v)>-1}).slice(0,6);
+  box.className="on";
+  box.innerHTML=hit.length?hit.map(function(g){return '<a href="#"><b>'+esc(g.t)+'</b><small>'+esc(g.s)+' &middot; Coming soon</small></a>'}).join(""):'<div class="none">No guide matches yet.</div>';
+});
+
+
+/* back to top */
+(function(){var b=$("#totop");
+  function chk(){b.classList.toggle("show",window.scrollY>500)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+})();
+</script>
+</body>
+</html>

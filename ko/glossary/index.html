@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>용어 사전 | K-Life Hub</title>
+<meta name="description" content="집을 구하고 계약하고 살 때 나오는 용어를 쉬운 말로 풀었어요. 등기부등본 용어는 예시 등기부와 함께 설명해요.">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--fg:#1d2328;--sub:#5b6670;--line:#e3e0d8;--brand:#1f5f5b;--brand-d:#174845;--soft:#e8f1ef;--warm:#f4efe4;--head:#f1efe9;--paper:#fffdf6;--danger:#9a3b2e;--dsoft:#fbeeea;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{word-break:keep-all;overflow-wrap:break-word;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg);line-height:1.85;font-size:1.125rem;text-align:left;-webkit-text-size-adjust:100%}
+a{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.read{max-width:760px}
+
+/* header (same as main page) */
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;min-height:60px}
+.logo{font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--brand);white-space:nowrap}
+.sp{flex:1}
+@media(max-width:340px){.logo{font-size:.92rem}.bar{gap:6px}}
+h1{font-size:2rem;line-height:1.35;margin:40px 0 28px}
+h2{font-size:1.3rem;line-height:1.4;margin:0 0 14px}
+
+/* search and chips */
+.search input{width:100%;padding:16px 18px;border:1.5px solid var(--line);border-radius:var(--r);font-size:1rem;background:var(--card);color:var(--fg)}
+.search input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.chips{display:flex;flex-direction:column;margin:22px 0 0;border:1.5px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden}
+.chip{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;color:var(--fg);padding:14px 18px;font-size:1rem;font-family:inherit;line-height:1.4;cursor:pointer}
+.chip:last-child{border-bottom:0}
+.chip:hover{background:var(--soft)}
+.chip .n{font-size:.88rem;color:var(--sub);font-weight:400}
+.chip.on{background:var(--soft);color:var(--brand);font-weight:800;box-shadow:inset 5px 0 0 var(--brand)}
+.chip.on .n{color:var(--brand)}
+.none{display:none;margin:40px 0;color:var(--sub)}
+
+/* term list */
+.grp{margin:56px 0 0;border:1.5px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden}
+.grp.hide{display:none}
+.grp h2{margin:0;padding:16px 20px;background:var(--brand);color:#fff;font-size:1.2rem;line-height:1.4;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.grp h2 span{font-size:.88rem;font-weight:400;opacity:.85}
+.term{border-top:1px solid var(--line)}
+.grp h2+.term{border-top:0}
+.term.hide{display:none}
+.th{display:flex;align-items:flex-start;gap:14px;width:100%;text-align:left;background:none;border:0;padding:16px 20px;cursor:pointer;font:inherit;color:inherit}
+.th:hover .tn{color:var(--brand)}
+.tn{flex:0 0 7.4em;font-weight:600;font-size:1rem;line-height:1.5}
+.ts{flex:1;color:var(--sub);font-size:.95rem;line-height:1.6;padding-top:1px}
+.th svg{flex:0 0 20px;width:20px;height:20px;margin-top:4px;color:var(--sub);transition:transform .2s}
+.term.open .th svg{transform:rotate(180deg)}
+.term.open{background:#fdfcf9}
+@media(max-width:560px){.th{flex-wrap:wrap;gap:4px 10px;padding:14px 14px}.tn{flex:1 1 calc(100% - 34px)}.ts{flex:1 1 100%;order:3;padding-right:4px}.th svg{order:2}.grp h2{padding:14px 14px}}
+.tb{padding:4px 20px 30px}
+@media(max-width:560px){.tb{padding:4px 12px 26px}}
+.tb p{margin:0 0 18px;font-size:1rem}
+.term.flash{animation:fl 1.6s ease-out}
+@keyframes fl{0%{background:#fff3c4}100%{background:transparent}}
+.term{scroll-margin-top:76px}
+a.gl{color:inherit;text-decoration:underline dotted var(--brand);text-underline-offset:4px;text-decoration-thickness:2px}
+a.gl:hover{color:var(--brand)}
+.see{font-size:.92rem;color:var(--sub);margin:22px 0 0}
+.see a{display:inline-block;margin:6px 8px 0 0;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--brand);text-decoration:none;font-weight:600;line-height:1.5}
+.see a:hover{background:#d5e6e2}
+.warn{background:var(--dsoft);border-left:4px solid var(--danger);border-radius:8px;padding:14px 18px;margin:0 0 22px;font-size:.98rem}
+.warn b{display:block;color:var(--danger);margin-bottom:2px}
+
+/* register example */
+.snip{margin:0 0 22px}
+.snip .cap{font-size:.9rem;color:var(--sub);margin:0 0 8px}
+.reg{border:1px solid #d9d2bd;border-radius:10px;background:var(--paper);overflow:hidden}
+.reg table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.88rem;line-height:1.65}
+.reg th,.reg td{padding:10px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #e8e1cc}
+.reg tr:last-child td{border-bottom:0}
+.reg th{background:#f3eedd;font-size:.8rem;color:#6a6248;font-weight:700;line-height:1.35}
+.reg td small{display:block;color:#6a6248;font-size:.78rem;line-height:1.55;margin-top:3px}
+.reg tr.sec td{background:#ece6d0;font-weight:800;font-size:.85rem;color:#4d4630;padding:8px 10px}
+.reg tr.del td{color:#8a8470;text-decoration:line-through}
+.reg tr.del td a{text-decoration:line-through}
+.reg .note-del{display:block;text-decoration:none;color:var(--danger);font-size:.78rem;margin-top:3px}
+.legend{font-size:.9rem;color:var(--sub);margin:10px 0 0}
+.fullhint{font-size:.9rem;color:var(--sub);margin:0 0 10px}
+
+/* footer (same as main page) */
+footer{background:#14201f;color:#c9d3d1;padding:48px 0 84px;margin-top:80px;line-height:1.65}
+footer h4{margin:0 0 12px;color:#fff;font-size:.95rem}
+footer .cols{display:grid;gap:28px;grid-template-columns:1fr}
+footer a{display:block;color:#c9d3d1;text-decoration:none;padding:5px 0;font-size:.95rem}
+footer a:hover{color:#fff}
+footer .fine{margin-top:32px;padding-top:20px;border-top:1px solid #2b3b39;font-size:.85rem;color:#93a3a0}
+.totop{position:fixed;right:16px;bottom:16px;z-index:30;width:48px;height:48px;border-radius:50%;border:0;background:var(--brand);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--brand-d)}
+.totop svg{width:22px;height:22px}
+</style>
+<link rel="canonical" href="https://www.klifehub.kr/ko/glossary/">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="../" aria-label="K-Life Hub"><img src="../../assets/img/logo.png" alt="K-Life Hub"></a>
+    <span class="sp"></span>
+    <select class="lang" data-lang-page="glossary"></select>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+<div class="read">
+
+<h1>용어 사전</h1>
+
+<div class="search"><input id="q" type="search" placeholder="용어 검색 (예: 특약, 근저당, 확정일자)" aria-label="용어 검색" autocomplete="off"></div>
+<div class="chips" id="chips" role="group" aria-label="분류"></div>
+
+<div class="none" id="none">맞는 용어가 아직 없어요.</div>
+<div id="list"></div>
+
+</div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>소개</h4>
+        <a href="#">K-Life Hub 소개</a>
+        <a href="#">출처 확인 방식</a>
+        <a href="#">문의</a>
+      </div>
+    </div>
+    <div class="fine">K-Life Hub는 일반 정보를 제공하며 법률 자문이 아니에요. 결정하기 전에 각 글에 적힌 공식 출처를 확인하세요.</div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<script src="../../assets/glossary-data.js"></script>
+<script src="../../assets/site.js" data-root="../../"></script>
+<script>
+var CATS=GL.CATS,SECS=GL.SECS,ROWS=GL.ROWS,FULL=GL.FULL,TERMS=GL.TERMS;
+
+/* ===== rendering ===== */
+var $=function(s){return document.querySelector(s)};
+var slug=function(id){return id.replace(/\s+/g,"-")};
+var byId={};TERMS.forEach(function(t){byId[t.id]=t});
+function link(text){
+  return text.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g,function(m,id,label){
+    return '<a class="gl" href="#'+slug(id)+'" data-go="'+id+'">'+(label||id)+'</a>';
+  });
+}
+function rowsHtml(keys){
+  var out="",lastSec=null,heads="";
+  keys.forEach(function(k){
+    var r=ROWS[k],s=SECS[r.s];
+    if(r.s!==lastSec){
+      out+='<tr class="sec"><td colspan="3">'+s.name+' <span style="font-weight:400">('+s.sub+')</span></td></tr><tr>'+s.head.map(function(h){return '<th>'+link(h)+'</th>'}).join("")+'</tr>';
+      lastSec=r.s;
+    }
+    out+='<tr'+(r.del?' class="del"':'')+'>'+r.c.map(function(c){return '<td>'+link(c)+'</td>'}).join("")+'</tr>';
+  });
+  return '<div class="reg"><table><colgroup><col style="width:15%"><col style="width:37%"><col style="width:48%"></colgroup><tbody>'+out+'</tbody></table></div>';
+}
+function termHtml(t,i){
+  var b=t.body.map(function(p){return '<p>'+link(p)+'</p>'}).join("");
+  var w=t.warn?'<div class="warn"><b>'+t.warn[0]+'</b>'+link(t.warn[1])+'</div>':'';
+  var sn="";
+  if(t.full){sn='<div class="snip">'+rowsHtml(FULL)+'<p class="legend">점선이 있는 단어를 누르면 그 용어의 설명으로 이동해요.</p></div>'}
+  else if(t.rows){sn='<div class="snip"><p class="cap">등기부에서는 이렇게 보여요</p>'+rowsHtml(t.rows)+'</div>'}
+  var see=(t.see&&t.see.length)?'<p class="see">함께 보기<br>'+t.see.map(function(s){return '<a href="#'+slug(s)+'" data-go="'+s+'">'+s+'</a>'}).join("")+'</p>':'';
+  return '<article class="term" id="'+slug(t.id)+'" data-id="'+t.id+'" data-cat="'+t.cat+'" data-q="'+(t.id+" "+(t.also||"")+" "+t.short).toLowerCase().replace(/\s+/g,"")+'">'
+   +'<button class="th" type="button" aria-expanded="false" aria-controls="b'+i+'"><span class="tn">'+t.id+'</span><span class="ts">'+t.short+'</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>'
+   +'<div class="tb" id="b'+i+'" hidden>'+b+w+sn+see+'</div></article>';
+}
+var idx=0;
+$("#list").innerHTML=CATS.map(function(c){
+  var ts=TERMS.filter(function(t){return t.cat===c.id});
+  return '<section class="grp" data-cat="'+c.id+'"><h2>'+c.name+'<span>'+ts.length+'개</span></h2>'+ts.map(function(t){return termHtml(t,idx++)}).join("")+'</section>';
+}).join("");
+$("#chips").innerHTML='<button class="chip on" type="button" data-c="all">전체<span class="n">'+TERMS.length+'개</span></button>'+CATS.map(function(c){return '<button class="chip" type="button" data-c="'+c.id+'">'+c.name+'<span class="n">'+TERMS.filter(function(x){return x.cat===c.id}).length+'개</span></button>'}).join("");
+
+var cat="all",qv="";
+function apply(){
+  var shown=0;
+  document.querySelectorAll(".grp").forEach(function(g){
+    var n=0;
+    g.querySelectorAll(".term").forEach(function(t){
+      var ok=(cat==="all"||t.dataset.cat===cat)&&(!qv||t.dataset.q.indexOf(qv)>-1);
+      t.classList.toggle("hide",!ok);if(ok)n++;
+    });
+    g.classList.toggle("hide",n===0);shown+=n;
+  });
+  $("#none").style.display=shown?"none":"block";
+}
+$("#chips").addEventListener("click",function(e){
+  var b=e.target.closest(".chip");if(!b)return;
+  cat=b.dataset.c;
+  document.querySelectorAll(".chip").forEach(function(x){x.classList.toggle("on",x===b)});
+  apply();
+});
+$("#q").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();e.target.blur()}});
+window.addEventListener("touchmove",function(){if(document.activeElement===$("#q"))$("#q").blur()},{passive:true});
+$("#q").addEventListener("input",function(e){qv=e.target.value.trim().toLowerCase().replace(/\s+/g,"");apply()});
+function setOpen(t,open){
+  t.classList.toggle("open",open);
+  var b=t.querySelector(".th"),body=t.querySelector(".tb");
+  b.setAttribute("aria-expanded",open);body.hidden=!open;
+}
+$("#list").addEventListener("click",function(e){
+  var a=e.target.closest("a[data-go]");
+  if(a){e.preventDefault();openTerm(a.dataset.go,true);return}
+  var b=e.target.closest(".th");if(!b)return;
+  var t=b.parentNode;setOpen(t,!t.classList.contains("open"));
+});
+function goTo(t,smooth){
+  requestAnimationFrame(function(){requestAnimationFrame(function(){
+    var hd=document.querySelector("header").offsetHeight;
+    var y=t.getBoundingClientRect().top+window.scrollY-hd-14;
+    window.scrollTo({top:Math.max(0,y),behavior:smooth?"smooth":"instant"});
+  })});
+}
+function openTerm(id,push){
+  var t=document.getElementById(slug(id));if(!t)return;
+  if(push&&history.replaceState)history.replaceState({y:window.scrollY},"",location.href);
+  var reset=false;
+  if(cat!=="all"||qv){reset=true;cat="all";qv="";$("#q").value="";$("#q").blur();document.querySelectorAll(".chip").forEach(function(x){x.classList.toggle("on",x.dataset.c==="all")});apply()}
+  setOpen(t,true);
+  t.classList.remove("flash");void t.offsetWidth;t.classList.add("flash");
+  goTo(t,!reset);
+  if(push&&history.pushState){history.pushState({y:null},"","#"+slug(id))}
+}
+function fromHash(){
+  var h=location.hash.slice(1);if(!h)return;
+  try{h=decodeURIComponent(h)}catch(x){}
+  var t=document.getElementById(h);if(t)openTerm(t.dataset.id,false);
+}
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+window.addEventListener("popstate",function(e){
+  if(e.state&&e.state.y!=null){window.scrollTo({top:e.state.y,behavior:"instant"})}
+  else fromHash();
+});
+fromHash();
+
+(function(){var b=$("#totop");
+  function chk(){b.classList.toggle("show",window.scrollY>500)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+})();
+</script>
+</body>
+</html>

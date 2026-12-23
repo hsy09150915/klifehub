@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>집 구하는 앱, 직방과 다방 쓰는 법: 매물 찾기, 중개사 문의, 허위매물 거르기 | K-Life Hub</title>
+<meta name="description" content="직방과 다방 앱으로 월세와 전세 매물을 찾고, 중개사에게 문의하고, 허위매물을 가려내는 방법.">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--fg:#1d2328;--sub:#5b6670;--line:#e3e0d8;--brand:#1f5f5b;--brand-d:#174845;--soft:#e8f1ef;--warm:#f4efe4;--head:#f1efe9;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{word-break:keep-all;overflow-wrap:break-word;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg);line-height:1.9;font-size:1.125rem;text-align:left;-webkit-text-size-adjust:100%}
+a{color:var(--brand)}
+a.gl{color:inherit;text-decoration:underline dotted var(--brand);text-underline-offset:4px;text-decoration-thickness:2px}
+a.gl:hover{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.read{max-width:720px}
+
+/* header (same as main page) */
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;min-height:60px}
+.logo{font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--brand);white-space:nowrap}
+.sp{flex:1}
+@media(max-width:340px){.logo{font-size:.92rem}.bar{gap:6px}}
+
+/* article */
+h1{font-size:2rem;line-height:1.35;margin:40px 0 14px}
+.stamp{color:var(--sub);font-size:.92rem;margin:0 0 36px}
+h2{font-size:1.4rem;line-height:1.4;margin:72px 0 20px}
+p{margin:0 0 22px}
+.lead{font-size:1.05rem}
+.premise{background:#eef4f2;border:1.5px solid #b9c9c5;border-left:5px solid var(--brand);border-radius:8px;padding:18px 20px;margin:0 0 8px}
+.premise p{margin:0}
+.premise b{display:block;margin-bottom:4px;color:#174845}
+.src{font-size:.8rem;color:var(--sub);white-space:nowrap}
+.key{margin:0 0 26px}
+.key b{display:block;color:var(--brand);font-size:1.08rem;margin-bottom:2px}
+.key p{margin:0}
+.pts{list-style:none;margin:12px 0 0;padding:0}
+.pts li{position:relative;padding:0 0 0 24px;margin:0 0 12px}
+.pts li:last-child{margin-bottom:0}
+.pts li::before{content:"";position:absolute;left:5px;top:.74em;width:7px;height:7px;border-radius:50%;background:var(--brand)}
+.key .goto{margin:14px 0 0;font-size:.97rem}
+a.ext{color:var(--brand);text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+.box .pts{margin:0 0 22px}
+.lead2{margin:0 0 12px}
+
+/* tables: rounded border, grey header, tinted first column, two columns kept on phones */
+.tbl{border:1.5px solid #b9c9c5;border-radius:var(--r);overflow:hidden;background:#fff;margin:0 0 12px;box-shadow:0 2px 8px rgba(23,72,69,.10)}
+.tbl table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.97rem;line-height:1.75}
+.tbl th,.tbl td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #d3dedb}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{background:#d9e6e3;font-size:.9rem;color:#174845;border-bottom:1.5px solid #b9c9c5}
+.tbl td:first-child{background:#eef4f2;width:38%;font-weight:700;border-right:1px solid #d3dedb}
+.tbl td:first-child{width:34%}.tbl .pts li{padding-left:18px}.tbl .pts li::before{left:3px;width:6px;height:6px}.tbl .pts{margin:0}.tbl .pts li{margin-bottom:8px}.tbl td>b{display:block}.tbl td>b+.pts{margin-top:8px}.tbl .pts+b{margin-top:16px}
+.tbl td small{display:block;font-weight:400;color:var(--sub);font-size:.88rem;margin-top:6px;line-height:1.6}
+.note{font-size:.95rem;color:var(--sub);margin:14px 0 0}
+
+/* steps */
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 0 52px;margin:0 0 30px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem;line-height:1}
+ol.steps li b{display:block;margin-bottom:2px}
+ol.steps li p{margin:0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 4px;margin:0 0 26px}
+
+
+/* ordered sections */
+.st{margin:0 0 64px}
+.st h3{display:flex;align-items:center;gap:12px;font-size:1.22rem;line-height:1.4;margin:0 0 18px}
+.st h3 .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1rem}
+
+/* sources */
+.srclist{margin:0;padding:0 0 0 24px;font-size:.93rem;line-height:1.8}
+.srclist li{margin:0 0 14px;padding-left:4px}
+.srclist small{display:block;color:var(--sub);word-break:break-all}
+
+/* footer (same as main page) */
+footer{background:#14201f;color:#c9d3d1;padding:48px 0 84px;margin-top:80px;line-height:1.65}
+footer h4{margin:0 0 12px;color:#fff;font-size:.95rem}
+footer .cols{display:grid;gap:28px;grid-template-columns:1fr}
+footer a{display:block;color:#c9d3d1;text-decoration:none;padding:5px 0;font-size:.95rem}
+footer a:hover{color:#fff}
+footer .fine{margin-top:32px;padding-top:20px;border-top:1px solid #2b3b39;font-size:.85rem;color:#93a3a0}
+.totop{position:fixed;right:16px;bottom:16px;z-index:30;width:48px;height:48px;border-radius:50%;border:0;background:var(--brand);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--brand-d)}
+.totop svg{width:22px;height:22px}
+.srcbox{margin:48px 0 0}.srcbox>summary{cursor:pointer;font-size:.95rem;font-weight:600;color:var(--muted,#6b6b6b);padding:10px 0}.srcbox[open]>summary{margin-bottom:12px}
+.st h4.sub{font-size:1rem;margin:26px 0 10px;color:var(--sub)}.st h4.sub:first-of-type{margin-top:0}
+</style>
+<link rel="canonical" href="https://www.klifehub.kr/ko/housing/apps/">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="../../" aria-label="K-Life Hub"><img src="../../../assets/img/logo.png" alt="K-Life Hub"></a>
+    <span class="sp"></span>
+    <select class="lang" data-lang-page="app"></select>
+  </div>
+</header>
+
+<main>
+<article class="wrap">
+<div class="read">
+
+<h1>집 구하는 앱, 직방과 다방 쓰는 법: 매물 찾기, 중개사 문의, 허위매물 거르기</h1>
+
+<p class="stamp">마지막 확인: 2026년 12월 12일</p>
+
+<p class="lead">한국의 월세와 전세 매물은 대부분 직방과 다방 같은 앱에 올라와요. 두 앱은 한국어 화면이에요. 번역 앱을 함께 쓰면서 매물을 찾고, 중개사에게 문의하고, 허위매물을 거르는 방법이에요.</p>
+
+<div class="premise">
+  <p><b>이 글의 전제</b>한국어를 읽기 어려운 외국인이 <a class="gl" href="../../glossary/#월세">월세</a>나 <a class="gl" href="../../glossary/#전세">전세</a> 집을 구하는 경우예요. 전국에 똑같이 적용돼요.</p>
+</div>
+
+<h2>순서와 내용</h2>
+
+<section class="st" id="s1">
+<h3><span class="n">1</span>직방이나 다방 앱을 설치하세요</h3>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>앱</th><th>알아 둘 것</th></tr></thead>
+  <tbody>
+    <tr><td>직방</td><td><b>설치</b>
+<ul class="pts">
+  <li><a class="ext" href="https://apps.apple.com/us/app/id503098735" target="_blank" rel="noopener noreferrer">App Store에서 받기</a> (iPhone)</li>
+  <li><a class="ext" href="https://play.google.com/store/apps/details?id=com.chbreeze.jikbang4a&hl=en_US" target="_blank" rel="noopener noreferrer">Google Play에서 받기</a> (Android)</li>
+</ul>
+<b style="display:block;margin-top:16px">쓰는 방법</b>
+<ul class="pts">
+  <li>지도에서 지역을 고르고 월세나 전세 매물을 찾으세요</li>
+  <li>마음에 드는 매물은 앱 안의 채팅으로 중개사에게 문의하세요. 전화를 걸지 않아도 돼요</li>
+</ul>
+<b style="display:block;margin-top:16px">알아 둘 것</b>
+<ul class="pts">
+  <li>직방 개발사는 외국어 버전이 제공되지 않는다고 답했어요</li>
+  <li>문의 메일은 <a class="ext" href="mailto:cs@zigbang.com">cs@zigbang.com</a>예요</li>
+</ul></td></tr>
+    <tr><td>다방</td><td><b>설치</b>
+<ul class="pts">
+  <li><a class="ext" href="https://apps.apple.com/us/app/id814840066" target="_blank" rel="noopener noreferrer">App Store에서 받기</a> (iPhone)</li>
+  <li><a class="ext" href="https://play.google.com/store/apps/details?id=kr.co.station3.dabang&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer">Google Play에서 받기</a> (Android)</li>
+</ul>
+<b style="display:block;margin-top:16px">쓰는 방법</b>
+<ul class="pts">
+  <li>원룸, 투룸, 오피스텔, 아파트 매물을 지도에서 찾으세요</li>
+  <li>마음에 드는 매물은 전화로 상담해요. 한국어 통화가 어려우면 앱의 채팅 문의로 아래 3번의 문장을 보내세요</li>
+</ul>
+<b style="display:block;margin-top:16px">알아 둘 것</b>
+<ul class="pts">
+  <li>앱 스토어에는 한국어만 표시돼요</li>
+  <li>고객센터는 <a class="ext" href="tel:1899-6840">1899-6840</a>이고, 메일은 <a class="ext" href="mailto:hello@dabangapp.com">hello@dabangapp.com</a>예요</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+<ul class="pts" style="margin-top:22px">
+  <li>한국어 통화가 어려우면 채팅으로 문의할 수 있는 직방을 먼저 쓰세요.</li>
+  <li>매물 글과 중개사의 답은 한국어로 와요. 스마트폰의 번역 앱으로 읽으세요.</li>
+</ul>
+
+</section>
+
+<section class="st" id="s2">
+<h3><span class="n">2</span>검색 조건을 정하고 매물 화면에서 확인하세요</h3>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>앱 화면의 칸</th><th>할 일</th></tr></thead>
+  <tbody>
+    <tr><td>거래 유형</td><td><b>고르세요</b>
+<ul class="pts">
+  <li>월세나 전세 중 내가 구하는 것을 고르세요</li>
+  <li>월세는 <a class="gl" href="../../glossary/#보증금">보증금</a>과 월세를 따로 적어 두세요</li>
+</ul></td></tr>
+    <tr><td>방 종류</td><td><b>고르세요</b>
+<ul class="pts">
+  <li>원룸, 투룸, 오피스텔, 빌라, 아파트 중에서 고르세요</li>
+  <li>같은 원룸도 건물 종류가 다를 수 있어요. 건물 종류는 <a class="ext" href="../house-types/">집 종류 구분하기 글</a>에서 구분하세요</li>
+</ul></td></tr>
+    <tr><td><a class="gl" href="../../glossary/#관리비">관리비</a></td><td><b>확인하세요</b>
+<ul class="pts">
+  <li>월세와 별도로 내는 돈이에요</li>
+  <li>관리비에 무엇이 포함되는지 중개사에게 꼭 물어보세요</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+</section>
+
+<section class="st" id="s3">
+<h3><span class="n">3</span>방문하기 전에 중개사에게 문의하세요</h3>
+
+<ul class="pts" style="margin-bottom:22px">
+  <li>아래 문장을 복사해서 앱의 채팅 문의에 붙여 넣으세요.</li>
+  <li>영어로 상담할 수 있는 중개사를 찾으려면 <a class="ext" href="../agent/">공인중개사 찾는 법 글</a>을 보세요.</li>
+</ul>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>묻고 싶은 것</th><th>복사해서 보낼 한국어 문장</th></tr></thead>
+  <tbody>
+    <tr><td>지금 계약할 수 있는지</td><td><b>문장</b>
+<ul class="pts">
+  <li>이 매물 지금 계약 가능한가요?</li>
+  <li>방문하려고 하는데 오늘 볼 수 있나요?</li>
+</ul></td></tr>
+    <tr><td>월세와 보증금</td><td><b>문장</b>
+<ul class="pts">
+  <li>보증금과 월세 조정이 가능한가요?</li>
+</ul></td></tr>
+    <tr><td>관리비</td><td><b>문장</b>
+<ul class="pts">
+  <li>관리비에 포함되는 항목이 무엇인가요?</li>
+  <li>관리비 말고 따로 내는 돈이 있나요?</li>
+</ul></td></tr>
+    <tr><td>영어 상담</td><td><b>문장</b>
+<ul class="pts">
+  <li>영어로 상담 가능한 분이 있나요?</li>
+  <li>저는 한국어를 잘 못해요. 채팅으로 상담해도 될까요?</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+</section>
+
+<section class="st" id="s4">
+<h3><span class="n">4</span>허위매물을 가려내세요</h3>
+
+<ul class="pts" style="margin-bottom:22px">
+  <li><a class="gl" href="../../glossary/#허위매물">허위매물</a>은 싼 가격으로 올려서 연락하게 한 뒤 다른 매물을 권하거나, 이미 계약된 매물을 그대로 두는 것을 말해요.</li>
+  <li>앱에 올라온 매물이어도 방문 전에 확인하고 가세요.</li>
+</ul>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>상황</th><th>할 일</th></tr></thead>
+  <tbody>
+    <tr><td>시세보다 눈에 띄게 싼 매물</td><td><b>할 일</b>
+<ul class="pts">
+  <li>같은 지역의 다른 매물과 월세를 비교하세요</li>
+  <li>문의할 때 위 3번의 "지금 계약 가능한가요?"를 먼저 보내세요</li>
+</ul></td></tr>
+    <tr><td>가 보니 상담 내용과 다른 매물</td><td><b>직방이면</b>
+<ul class="pts">
+  <li>직방 앱의 헛걸음보상제를 신청하세요. 보고 간 매물이 상담 내용과 다르면 신청할 수 있어요</li>
+  <li>채팅 화면을 캡처해서 보관하세요</li>
+</ul></td></tr>
+    <tr><td>다방에서 허위매물을 발견했을 때</td><td><b>다방이면</b>
+<ul class="pts">
+  <li>매물 화면에서 허위매물 신고를 하세요</li>
+</ul></td></tr>
+    <tr><td>방문한 집의 종류</td><td><b>할 일</b>
+<ul class="pts">
+  <li><a class="gl" href="../../glossary/#건축물대장">건축물대장</a>에 적힌 종류와 앱의 설명이 같은지 확인하세요</li>
+  <li>방법은 <a class="ext" href="../house-types/">집 종류 구분하기 글</a>에 있어요</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+</section>
+
+<details class="srcbox">
+<summary>출처 보기</summary>
+<ol class="srclist">
+  <li>직방, 앱 스토어 소개 (한글 페이지: 채팅 문의, 헛걸음보상제)<small><a class="ext" href="https://apps.apple.com/kr/app/id503098735" target="_blank" rel="noopener noreferrer">https://apps.apple.com/kr/app/id503098735</a></small></li>
+  <li>직방, Google Play (개발사 답변: 외국어 버전 없음)<small><a class="ext" href="https://play.google.com/store/apps/details?id=com.chbreeze.jikbang4a&hl=en_NZ&gl=US" target="_blank" rel="noopener noreferrer">https://play.google.com/store/apps/details?id=com.chbreeze.jikbang4a&hl=en_NZ&gl=US</a></small></li>
+  <li>다방, 앱 스토어 소개 (한글 페이지: 전화 상담, 허위매물 신고, 고객센터)<small><a class="ext" href="https://apps.apple.com/KR/app/id814840066" target="_blank" rel="noopener noreferrer">https://apps.apple.com/KR/app/id814840066</a></small></li>
+  <li>다방, Google Play<small><a class="ext" href="https://play.google.com/store/apps/details?id=kr.co.station3.dabang&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer">https://play.google.com/store/apps/details?id=kr.co.station3.dabang&hl=en_US&gl=US</a></small></li>
+  <li>국가법령정보센터, 공인중개사법 (제18조의2 중개대상물의 표시와 광고)<small><a class="ext" href="https://www.law.go.kr/법령/공인중개사법" target="_blank" rel="noopener noreferrer">https://www.law.go.kr/법령/공인중개사법</a></small></li>
+  <li>한국인터넷자율정책기구 부동산매물클린관리센터가 집계한 허위매물 유형 (문화일보, 한글 페이지)<small><a class="ext" href="https://www.munhwa.com/article/11144924" target="_blank" rel="noopener noreferrer">https://www.munhwa.com/article/11144924</a></small></li>
+</ol>
+</details>
+
+</div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>소개</h4>
+        <a href="#">K-Life Hub 소개</a>
+        <a href="#">출처 확인 방식</a>
+        <a href="#">문의</a>
+      </div>
+    </div>
+    <div class="fine">K-Life Hub는 일반 정보를 제공하며 법률 자문이 아니에요. 결정하기 전에 각 글에 적힌 공식 출처를 확인하세요.</div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<script src="../../../assets/site.js" data-root="../../../"></script>
+<script>
+(function(){var b=document.getElementById("totop");
+  function chk(){b.classList.toggle("show",window.scrollY>500)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+})();
+</script>
+</body>
+</html>

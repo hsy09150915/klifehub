@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>집 종류 구분하기: 원룸, 빌라, 오피스텔, 아파트의 차이와 계약 전 확인할 것 | K-Life Hub</title>
+<meta name="description" content="원룸, 빌라, 오피스텔, 아파트의 법적 차이와 건축물대장으로 집 종류를 확인하는 방법, 종류마다 다른 보증금 위험.">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--fg:#1d2328;--sub:#5b6670;--line:#e3e0d8;--brand:#1f5f5b;--brand-d:#174845;--soft:#e8f1ef;--warm:#f4efe4;--head:#f1efe9;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{word-break:keep-all;overflow-wrap:break-word;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg);line-height:1.9;font-size:1.125rem;text-align:left;-webkit-text-size-adjust:100%}
+a{color:var(--brand)}
+a.gl{color:inherit;text-decoration:underline dotted var(--brand);text-underline-offset:4px;text-decoration-thickness:2px}
+a.gl:hover{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.read{max-width:720px}
+
+/* header (same as main page) */
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;min-height:60px}
+.logo{font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--brand);white-space:nowrap}
+.sp{flex:1}
+@media(max-width:340px){.logo{font-size:.92rem}.bar{gap:6px}}
+
+/* article */
+h1{font-size:2rem;line-height:1.35;margin:40px 0 14px}
+.stamp{color:var(--sub);font-size:.92rem;margin:0 0 36px}
+h2{font-size:1.4rem;line-height:1.4;margin:72px 0 20px}
+p{margin:0 0 22px}
+.lead{font-size:1.05rem}
+.premise{background:#eef4f2;border:1.5px solid #b9c9c5;border-left:5px solid var(--brand);border-radius:8px;padding:18px 20px;margin:0 0 8px}
+.premise p{margin:0}
+.premise b{display:block;margin-bottom:4px;color:#174845}
+.src{font-size:.8rem;color:var(--sub);white-space:nowrap}
+.key{margin:0 0 26px}
+.key b{display:block;color:var(--brand);font-size:1.08rem;margin-bottom:2px}
+.key p{margin:0}
+.pts{list-style:none;margin:12px 0 0;padding:0}
+.pts li{position:relative;padding:0 0 0 24px;margin:0 0 12px}
+.pts li:last-child{margin-bottom:0}
+.pts li::before{content:"";position:absolute;left:5px;top:.74em;width:7px;height:7px;border-radius:50%;background:var(--brand)}
+.key .goto{margin:14px 0 0;font-size:.97rem}
+a.ext{color:var(--brand);text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+.box .pts{margin:0 0 22px}
+.lead2{margin:0 0 12px}
+
+/* tables: rounded border, grey header, tinted first column, two columns kept on phones */
+.tbl{border:1.5px solid #b9c9c5;border-radius:var(--r);overflow:hidden;background:#fff;margin:0 0 12px;box-shadow:0 2px 8px rgba(23,72,69,.10)}
+.tbl table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.97rem;line-height:1.75}
+.tbl th,.tbl td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #d3dedb}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{background:#d9e6e3;font-size:.9rem;color:#174845;border-bottom:1.5px solid #b9c9c5}
+.tbl td:first-child{background:#eef4f2;width:38%;font-weight:700;border-right:1px solid #d3dedb}
+.tbl td:first-child{width:34%}.tbl .pts li{padding-left:18px}.tbl .pts li::before{left:3px;width:6px;height:6px}.tbl .pts{margin:0}.tbl .pts li{margin-bottom:8px}.tbl td>b{display:block}.tbl td>b+.pts{margin-top:8px}.tbl .pts+b{margin-top:16px}
+.tbl td small{display:block;font-weight:400;color:var(--sub);font-size:.88rem;margin-top:6px;line-height:1.6}
+.note{font-size:.95rem;color:var(--sub);margin:14px 0 0}
+
+/* steps */
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 0 52px;margin:0 0 30px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem;line-height:1}
+ol.steps li b{display:block;margin-bottom:2px}
+ol.steps li p{margin:0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 4px;margin:0 0 26px}
+
+
+/* ordered sections */
+.st{margin:0 0 64px}
+.st h3{display:flex;align-items:center;gap:12px;font-size:1.22rem;line-height:1.4;margin:0 0 18px}
+.st h3 .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1rem}
+
+/* sources */
+.srclist{margin:0;padding:0 0 0 24px;font-size:.93rem;line-height:1.8}
+.srclist li{margin:0 0 14px;padding-left:4px}
+.srclist small{display:block;color:var(--sub);word-break:break-all}
+
+/* footer (same as main page) */
+footer{background:#14201f;color:#c9d3d1;padding:48px 0 84px;margin-top:80px;line-height:1.65}
+footer h4{margin:0 0 12px;color:#fff;font-size:.95rem}
+footer .cols{display:grid;gap:28px;grid-template-columns:1fr}
+footer a{display:block;color:#c9d3d1;text-decoration:none;padding:5px 0;font-size:.95rem}
+footer a:hover{color:#fff}
+footer .fine{margin-top:32px;padding-top:20px;border-top:1px solid #2b3b39;font-size:.85rem;color:#93a3a0}
+.totop{position:fixed;right:16px;bottom:16px;z-index:30;width:48px;height:48px;border-radius:50%;border:0;background:var(--brand);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--brand-d)}
+.totop svg{width:22px;height:22px}
+.srcbox{margin:48px 0 0}.srcbox>summary{cursor:pointer;font-size:.95rem;font-weight:600;color:var(--muted,#6b6b6b);padding:10px 0}.srcbox[open]>summary{margin-bottom:12px}
+.st h4.sub{font-size:1rem;margin:26px 0 10px;color:var(--sub)}.st h4.sub:first-of-type{margin-top:0}
+.ph{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px;margin:24px 0 0}.ph figure{margin:0}.ph img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center top;display:block;border-radius:var(--r);border:1px solid #d3dedb}.ph figcaption{font-size:.8rem;line-height:1.6;color:#555;padding-top:8px;text-align:left}
+</style>
+<link rel="canonical" href="https://www.klifehub.kr/ko/housing/house-types/">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="../../" aria-label="K-Life Hub"><img src="../../../assets/img/logo.png" alt="K-Life Hub"></a>
+    <span class="sp"></span>
+    <select class="lang" data-lang-page="house"></select>
+  </div>
+</header>
+
+<main>
+<article class="wrap">
+<div class="read">
+
+<h1>집 종류 구분하기: 원룸, 빌라, 오피스텔, 아파트의 차이와 계약 전 확인할 것</h1>
+
+<p class="stamp">마지막 확인: 2026년 12월 12일</p>
+
+<p class="lead">실생활에서 쓰는 집의 분류와 법에서 정한 집의 명칭은 조금 달라요. 내가 구하는 집이 어떤 종류인지 알아보고, 종류마다 다른 보증금 위험을 확인하는 방법이에요.</p>
+
+<h2>순서와 내용</h2>
+
+<section class="st" id="s1">
+<h3><span class="n">1</span>실생활에서 부르는 이름은 법에서 정한 집 종류가 아니에요</h3>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>실생활에서 부르는 말</th><th>뜻과 알아 둘 것</th></tr></thead>
+  <tbody>
+    <tr><td><a class="gl" href="../../glossary/#원룸">원룸</a>, <a class="gl" href="../../glossary/#투룸">투룸</a></td><td><b>뜻</b>
+<ul class="pts">
+  <li>원룸은 방과 주방이 한 공간에 있는 스튜디오 형태예요. 욕실은 따로 있어요</li>
+  <li>투룸은 방이 둘이고 거실이 있는 형태예요. 거실과 주방이 한 공간인 경우도 있어요</li>
+</ul>
+<b style="display:block;margin-top:16px">알아 둘 것</b>
+<ul class="pts">
+  <li>건물 종류가 아니에요. 방의 수에 따라 구분하는 기준이라고 보면 돼요</li>
+  <li>같은 원룸도 건물은 <a class="gl" href="../../glossary/#다가구주택">다가구주택</a>, <a class="gl" href="../../glossary/#다세대주택">다세대주택</a>, <a class="gl" href="../../glossary/#오피스텔">오피스텔</a>, <a class="gl" href="../../glossary/#근린생활시설">근린생활시설</a> 중 하나예요. 드물게 <a class="gl" href="../../glossary/#아파트">아파트</a>에도 있어요</li>
+</ul></td></tr>
+    <tr><td><a class="gl" href="../../glossary/#1.5룸">1.5룸</a></td><td><b>뜻</b>
+<ul class="pts">
+  <li>방이 하나이고 거실과 주방이 있는 구조예요</li>
+</ul>
+<b style="display:block;margin-top:16px">알아 둘 것</b>
+<ul class="pts">
+  <li>법에서 정한 말이 아니라 매물 광고에서 쓰는 말이에요</li>
+  <li>거실과 주방이 한 공간인 집도 있고, 문으로 나뉜 집도 있어요</li>
+</ul></td></tr>
+    <tr><td><a class="gl" href="../../glossary/#빌라">빌라</a></td><td><b>뜻</b>
+<ul class="pts">
+  <li>법에서 쓰는 말이 아니에요</li>
+  <li>보통 <a class="gl" href="../../glossary/#연립주택">연립주택</a>이나 다세대주택을 가리켜요</li>
+  <li>주택으로 쓰는 층이 4개 층 이하인 건물이에요</li>
+  <li>1층 전체를 <a class="gl" href="../../glossary/#필로티">필로티</a> 주차장으로 쓰면 그 층은 세지 않아서, 겉으로는 5층으로 보이는 건물도 있어요</li>
+</ul>
+<b style="display:block;margin-top:16px">알아 둘 것</b>
+<ul class="pts">
+  <li>다가구주택을 빌라라고 부르는 매물도 있어요</li>
+</ul></td></tr>
+    <tr><td>부동산 앱의 방 종류 칸</td><td><b>뜻</b>
+<ul class="pts">
+  <li>집을 구하는 부동산 앱인 직방과 다방에서 고르는 아파트, 원룸, 투룸, 오피스텔, 빌라, 주택은 앱이 나눈 이름이에요</li>
+</ul>
+<b style="display:block;margin-top:16px">알아 둘 것</b>
+<ul class="pts">
+  <li>법에서 정한 집 종류와 다르게 묶여 있어요</li>
+  <li>내가 빌릴 집의 종류는 아래 3번에서 건축물대장으로 확인하세요</li>
+</ul></td></tr>
+    <tr><td><a class="gl" href="../../glossary/#도시형생활주택">도시형생활주택</a><small>줄여서 도생</small></td><td><b>뜻</b>
+<ul class="pts">
+  <li>도시지역에 짓는 300세대 미만의 작은 공동주택이에요</li>
+  <li>집 하나의 <a class="gl" href="../../glossary/#전용면적">전용면적</a>이 85㎡ 이하예요</li>
+</ul>
+<b style="display:block;margin-top:16px">알아 둘 것</b>
+<ul class="pts">
+  <li>건물 종류는 아파트, 연립주택, 다세대주택 중 하나예요</li>
+  <li>겉모습이 오피스텔과 비슷해서 건물만 봐서는 구분이 안 돼요</li>
+  <li>건축물대장의 주용도가 공동주택이면 주택이고, 업무시설이면 오피스텔이에요</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+</section>
+
+<section class="st" id="s2">
+<h3><span class="n">2</span>법에서 정한 집 종류는 이렇게 나뉘어요</h3>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>집 종류</th><th>기준과 등기</th></tr></thead>
+  <tbody>
+    <tr><td>아파트</td><td><b>기준</b>
+<ul class="pts">
+  <li><a class="gl" href="../../glossary/#공동주택">공동주택</a>이에요</li>
+  <li>주택으로 쓰는 층이 5개 층 이상이에요</li>
+</ul>
+<b style="display:block;margin-top:16px">등기</b>
+<ul class="pts">
+  <li>호마다 따로 등기해요</li>
+</ul></td></tr>
+    <tr><td>연립주택, 다세대주택</td><td><b>기준</b>
+<ul class="pts">
+  <li>공동주택이에요</li>
+  <li>주택으로 쓰는 층이 4개 층 이하예요</li>
+  <li>건물 한 동의 주택 바닥면적 합계가 큰 쪽이 연립주택, 작은 쪽이 다세대주택이에요</li>
+</ul>
+<b style="display:block;margin-top:16px">등기</b>
+<ul class="pts">
+  <li>호마다 따로 등기해요</li>
+</ul></td></tr>
+    <tr><td>다가구주택</td><td><b>기준</b>
+<ul class="pts">
+  <li><a class="gl" href="../../glossary/#단독주택">단독주택</a>이에요</li>
+  <li>건물 한 동 전체를 집주인 한 명이 소유하고, 여러 가구가 따로 살아요</li>
+</ul>
+<b style="display:block;margin-top:16px">등기</b>
+<ul class="pts">
+  <li>건물 전체가 등기 하나예요</li>
+</ul></td></tr>
+    <tr><td>오피스텔</td><td><b>기준</b>
+<ul class="pts">
+  <li>법에서는 업무시설이에요. 주택이 아니에요</li>
+  <li>실제로는 집처럼 쓰는 곳이 많아요</li>
+</ul>
+<b style="display:block;margin-top:16px">등기</b>
+<ul class="pts">
+  <li>호마다 따로 등기해요</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+<ul class="pts" style="margin-top:22px">
+  <li><a class="gl" href="../../glossary/#건축물대장">건축물대장</a>에 적힌 종류가 기준이에요. 매물 광고에 쓴 이름은 기준이 아니에요.</li>
+</ul>
+
+<div class="ph"><figure><img src="../../../assets/img/apt.jpg" alt="서울 가락동 아파트 단지"><figcaption>아파트 예시: 서울 가락동. 사진: Stegano, <a class="ext" href="https://commons.wikimedia.org/wiki/File:Seoul_garak_APT.jpg" target="_blank" rel="noopener">위키미디어 공용</a>, 퍼블릭 도메인</figcaption></figure><figure><img src="../../../assets/img/villa.jpg" alt="1층이 필로티 구조인 다세대주택"><figcaption>다세대주택(빌라) 예시: 경기도 과천시. 1층을 기둥으로 띄운 필로티 구조예요. 사진: <a class="ext" href="https://commons.wikimedia.org/wiki/File:2020-03-27_17.24.27_%EA%B3%BC%EC%B2%9C%EC%8B%9C_%ED%96%A5%EC%B4%8C6%EA%B8%B8_60_%EB%8B%A4%EC%84%B8%EB%8C%80%EC%A3%BC%ED%83%9D.jpg" target="_blank" rel="noopener">위키미디어 공용</a>, CC0</figcaption></figure><figure><img src="../../../assets/img/officetel.jpg" alt="서울 강동구 강일포디움 오피스텔"><figcaption>오피스텔 예시: 서울 강동구. 건물만 봐서는 도시형생활주택과 구분이 안 돼요. 사진: <a class="ext" href="https://data.si.re.kr/photo/06b00701dc70000" target="_blank" rel="noopener">서울연구원 서울연구데이터서비스</a>, 공공누리 1유형(CC BY)</figcaption></figure></div>
+
+</section>
+
+<section class="st" id="s3">
+<h3><span class="n">3</span>건축물대장으로 집 종류를 확인하세요</h3>
+
+<ul class="pts" style="margin-bottom:22px">
+  <li>건축물대장은 누구나 볼 수 있어요. <a class="ext" href="https://gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000098" target="_blank" rel="noopener noreferrer">정부24 건축물대장 발급</a>이나 <a class="ext" href="https://cloud.eais.go.kr" target="_blank" rel="noopener noreferrer">세움터</a>에서 받을 수 있어요.</li>
+  <li>계약하기 전에 중개사에게 건축물대장을 보여 달라고 하세요.</li>
+  <li>아래 네 가지를 대장에서 찾아보세요.</li>
+</ul>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>대장에서 볼 칸</th><th>확인할 것</th></tr></thead>
+  <tbody>
+    <tr><td>주용도</td><td><b>보세요</b>
+<ul class="pts">
+  <li>다가구주택, 다세대주택, 오피스텔, 근린생활시설 중 무엇인지 보세요</li>
+  <li>매물 광고에 쓴 이름과 달라도 대장이 기준이에요</li>
+</ul></td></tr>
+    <tr><td>내가 빌릴 층의 용도</td><td><b>보세요</b>
+<ul class="pts">
+  <li>건물 전체와 내 층의 용도가 다를 수 있어요</li>
+  <li>내 층이 근린생활시설로 적혀 있으면 집으로 허가받은 곳이 아니에요</li>
+</ul></td></tr>
+    <tr><td><a class="gl" href="../../glossary/#위반건축물">위반건축물</a> 표시</td><td><b>표시가 있으면</b>
+<ul class="pts">
+  <li><a class="gl" href="../../glossary/#전세보증금-반환보증">전세보증금 반환보증</a>에 가입할 수 없어요. 아파트는 예외예요</li>
+  <li>허가 없이 방을 쪼개거나 늘린 집일 수 있어요. 그런 방을 빌리면 보증금 보호를 받지 못할 수 있어요</li>
+</ul></td></tr>
+    <tr><td>가구수</td><td><b>다가구주택이면</b>
+<ul class="pts">
+  <li>대장에 적힌 가구수와 건물에 실제로 있는 현관문 수가 같은지 세어 보세요</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+</section>
+
+<section class="st" id="s4">
+<h3><span class="n">4</span>집을 빌릴 때는 종류마다 보증금 위험이 달라요</h3>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>집 종류</th><th>위험과 계약 전에 할 일</th></tr></thead>
+  <tbody>
+    <tr><td>다가구주택</td><td><b>위험</b>
+<ul class="pts">
+  <li>같은 건물 다른 세입자의 <a class="gl" href="../../glossary/#보증금">보증금</a>은 <a class="gl" href="../../glossary/#등기부등본">등기부등본</a>에 나오지 않아요</li>
+  <li>그 보증금이 내 보증금보다 먼저 돌려받는 몫(<a class="gl" href="../../glossary/#선순위">선순위</a>)일 수 있어요</li>
+</ul>
+<b style="display:block;margin-top:16px">계약 전에 할 일</b>
+<ul class="pts">
+  <li>집주인에게 확정일자 부여 정보와 납세증명서를 보여 달라고 하세요. 계약할 때 보여 주는 것이 집주인의 의무예요(<a class="ext" href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031157321" target="_blank" rel="noopener noreferrer">주택임대차보호법 제3조의7</a>)</li>
+  <li>집주인이 동의하면 <a class="gl" href="../../glossary/#확정일자">확정일자</a> 부여현황을 받아 볼 수 있어요. 집주인에게 동의서를 받으세요</li>
+  <li><a class="gl" href="../../glossary/#전입세대확인서">전입세대확인서</a>로 건물에 전입신고한 세대 수를 확인하고, 확정일자 부여현황과 맞춰 보세요</li>
+</ul></td></tr>
+    <tr><td>다세대주택, 연립주택, 오피스텔, 아파트</td><td><b>위험</b>
+<ul class="pts">
+  <li>건물 전체를 담보로 한 큰 빚이 있으면 내 보증금이 위험해져요</li>
+</ul>
+<b style="display:block;margin-top:16px">계약 전에 할 일</b>
+<ul class="pts">
+  <li>내가 빌릴 호의 등기부등본에서 <a class="gl" href="../../glossary/#을구">을구</a>의 근저당 금액을 확인하세요</li>
+  <li><a class="gl" href="../../glossary/#갑구">갑구</a>에 압류나 가압류가 없는지 확인하세요</li>
+</ul></td></tr>
+    <tr><td>오피스텔</td><td><b>알아 둘 것</b>
+<ul class="pts">
+  <li>집으로 쓰는 오피스텔은 주택임대차보호법을 적용받아요. 서류상 용도가 아니라 실제로 집으로 쓰는지로 판단해요</li>
+  <li>계약 때는 집으로 쓰지 않던 곳을 세입자가 나중에 고쳐 쓴 경우에는 보호받지 못해요</li>
+</ul>
+<b style="display:block;margin-top:16px">계약 전에 할 일</b>
+<ul class="pts">
+  <li>계약서나 중개대상물 확인설명서에 "주거용"이라고 적어 달라고 하세요. 적혀 있지 않으면 전세보증금 반환보증에 가입할 수 없어요</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h4 class="sub">전세보증금 반환보증에 가입할 수 있는 집</h4>
+
+<ul class="pts" style="margin-bottom:22px">
+  <li>주택도시보증공사(HUG)의 전세보증금 반환보증 기준이에요. 외국인도 가입할 수 있어요.</li>
+  <li>전세 계약 기간이 1년 이상이어야 하고, 공인중개사를 통해 계약해야 해요.</li>
+</ul>
+
+<div class="tbl">
+<table>
+  <thead><tr><th>건축물대장에 적힌 것</th><th>가입</th></tr></thead>
+  <tbody>
+    <tr><td>다가구, 다세대, 연립, 아파트</td><td><b>가입</b>
+<ul class="pts">
+  <li>다른 조건을 갖추면 가입할 수 있어요</li>
+</ul></td></tr>
+    <tr><td>주거용 오피스텔</td><td><b>가입</b>
+<ul class="pts">
+  <li>계약서나 확인설명서에 주거용이라고 적혀 있어야 가입할 수 있어요</li>
+</ul></td></tr>
+    <tr><td>근린생활시설</td><td><b>가입</b>
+<ul class="pts">
+  <li>가입할 수 없어요</li>
+</ul></td></tr>
+    <tr><td>위반건축물 표시가 있는 집</td><td><b>가입</b>
+<ul class="pts">
+  <li>가입할 수 없어요. 아파트는 예외예요</li>
+</ul></td></tr>
+  </tbody>
+</table>
+</div>
+
+<ul class="pts" style="margin-top:22px">
+  <li>보증이 필요하면 건축물대장에 주택으로 적힌 집을 구하세요. 가입 조건은 <a class="ext" href="https://www.khug.or.kr/hug/web/ig/dr/igdr000001.jsp" target="_blank" rel="noopener noreferrer">주택도시보증공사 전세보증금 반환보증 안내</a>에 있어요. 모두 한글 페이지예요.</li>
+</ul>
+
+</section>
+
+<details class="srcbox">
+<summary>출처 보기</summary>
+<ol class="srclist">
+  <li>브런치, 1.5룸 오피스텔 구조 설명 (한글 페이지)<small><a class="ext" href="https://brunch.co.kr/@2002cta/4403" target="_blank" rel="noopener noreferrer">https://brunch.co.kr/@2002cta/4403</a></small></li>
+  <li>국가법령정보센터, 건축법 시행령 별표 1 용도별 건축물의 종류 (아파트, 연립주택, 다세대주택, 다가구주택, 오피스텔)<small><a class="ext" href="https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=171205713" target="_blank" rel="noopener noreferrer">https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=171205713</a></small></li>
+  <li>국가법령정보센터, 주택법 제2조 정의 (도시형 생활주택, 국민주택규모)<small><a class="ext" href="https://www.law.go.kr/lsLinkCommonInfo.do?ancYnChk&chrClsCd=010202&lsJoLnkSeq=1024456523" target="_blank" rel="noopener noreferrer">https://www.law.go.kr/lsLinkCommonInfo.do?ancYnChk&chrClsCd=010202&lsJoLnkSeq=1024456523</a></small></li>
+  <li>국가법령정보센터, 주택법 시행령 제10조 도시형 생활주택<small><a class="ext" href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034464569" target="_blank" rel="noopener noreferrer">https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034464569</a></small></li>
+  <li>국가법령정보센터, 주택임대차보호법 제3조의7 임대인의 정보 제시 의무<small><a class="ext" href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031157321" target="_blank" rel="noopener noreferrer">https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031157321</a></small></li>
+  <li>찾기쉬운 생활법령정보, 주택임대차보호법의 적용 (실제 용도로 판단)<small><a class="ext" href="http://easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=1&cciNo=2&cnpClsNo=1&csmSeq=629&popMenu=ov" target="_blank" rel="noopener noreferrer">http://easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=1&cciNo=2&cnpClsNo=1&csmSeq=629&popMenu=ov</a></small></li>
+  <li>주택도시보증공사, 전세보증금 반환보증 상품개요<small><a class="ext" href="https://www.khug.or.kr/hug/web/ig/dr/igdr000001.jsp" target="_blank" rel="noopener noreferrer">https://www.khug.or.kr/hug/web/ig/dr/igdr000001.jsp</a></small></li>
+  <li>주택도시보증공사, 전세보증금 반환보증 이용절차와 제출서류 (전입세대확인서, 건축물대장)<small><a class="ext" href="https://www.khug.or.kr/hug/web/ig/dr/igdr000002.jsp?tabMenu=Y" target="_blank" rel="noopener noreferrer">https://www.khug.or.kr/hug/web/ig/dr/igdr000002.jsp?tabMenu=Y</a></small></li>
+  <li>주택도시보증공사 전세사기예방센터, 선순위 임차보증금 및 근저당 허위 고지<small><a class="ext" href="https://www.khug.or.kr/jeonse/web/s02/s020402.jsp" target="_blank" rel="noopener noreferrer">https://www.khug.or.kr/jeonse/web/s02/s020402.jsp</a></small></li>
+  <li>서울 동작구, 건축물대장과 건축물 현황도 활용 방법<small><a class="ext" href="http://enews.dongjak.go.kr/webzine/view.action?vo.skno=10&vo.uccno=20151120152246158" target="_blank" rel="noopener noreferrer">http://enews.dongjak.go.kr/webzine/view.action?vo.skno=10&vo.uccno=20151120152246158</a></small></li>
+  <li>경기 안산시, 주택임대차계약 체크리스트 (정부24 건축물대장 열람)<small><a class="ext" href="https://www.ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=www01801" target="_blank" rel="noopener noreferrer">https://www.ansan.go.kr/www/common/cntnts/selectContents.do?cntnts_id=www01801</a></small></li>
+</ol>
+</details>
+
+</div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>소개</h4>
+        <a href="#">K-Life Hub 소개</a>
+        <a href="#">출처 확인 방식</a>
+        <a href="#">문의</a>
+      </div>
+    </div>
+    <div class="fine">K-Life Hub는 일반 정보를 제공하며 법률 자문이 아니에요. 결정하기 전에 각 글에 적힌 공식 출처를 확인하세요.</div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<script src="../../../assets/site.js" data-root="../../../"></script>
+<script>
+(function(){var b=document.getElementById("totop");
+  function chk(){b.classList.toggle("show",window.scrollY>500)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+})();
+</script>
+</body>
+</html>
