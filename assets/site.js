@@ -2,6 +2,7 @@
    언어 추가: langs 에 한 줄 추가, soon 에 "준비 중" 문구 추가
    번역본 추가: pages 의 해당 글에 언어 코드와 파일 이름 추가
    각 페이지는 <select class="lang" data-lang-page="글이름"></select> 한 줄만 있으면 됩니다. */
+window.__GU=function(f){var M={"ko.html":__ROOT+"ko/","index.html":__ROOT+"en/","glossary-ko.html":__ROOT+"ko/glossary/","guide-stay-ko.html":__ROOT+"ko/housing/stay/","guide-lodging-ko.html":__ROOT+"ko/housing/lodging/","guide-agent-ko.html":__ROOT+"ko/housing/agent/","guide-house-ko.html":__ROOT+"ko/housing/house-types/","guide-app-ko.html":__ROOT+"ko/housing/apps/","cat-finding-ko.html":__ROOT+"ko/guides/finding/","cat-moving-ko.html":__ROOT+"ko/guides/moving/","cat-settling-ko.html":__ROOT+"ko/guides/settling/","cat-leaving-ko.html":__ROOT+"ko/guides/leaving/","cat-life-ko.html":__ROOT+"ko/guides/life/","cat-finding-en.html":__ROOT+"en/guides/finding/","cat-moving-en.html":__ROOT+"en/guides/moving/","cat-settling-en.html":__ROOT+"en/guides/settling/","cat-leaving-en.html":__ROOT+"en/guides/leaving/","cat-life-en.html":__ROOT+"en/guides/life/"};return M[f]||f};
 var __ROOT=(document.currentScript&&document.currentScript.getAttribute("data-root"))||"";
 (function(){
 var SITE={
@@ -20,7 +21,12 @@ var SITE={
     lodging:{ko:__ROOT+"ko/housing/lodging/"},
     agent:{ko:__ROOT+"ko/housing/agent/"},
     house:{ko:__ROOT+"ko/housing/house-types/"},
-    app:{ko:__ROOT+"ko/housing/apps/"}
+    app:{ko:__ROOT+"ko/housing/apps/"},
+    cat_finding:{ko:__ROOT+"ko/guides/finding/",en:__ROOT+"en/guides/finding/"},
+    cat_moving:{ko:__ROOT+"ko/guides/moving/",en:__ROOT+"en/guides/moving/"},
+    cat_settling:{ko:__ROOT+"ko/guides/settling/",en:__ROOT+"en/guides/settling/"},
+    cat_leaving:{ko:__ROOT+"ko/guides/leaving/",en:__ROOT+"en/guides/leaving/"},
+    cat_life:{ko:__ROOT+"ko/guides/life/",en:__ROOT+"en/guides/life/"}
   }
 };
 

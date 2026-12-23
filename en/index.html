@@ -46,11 +46,12 @@ h2{font-size:1.3rem;margin-bottom:10px}
 .card li a{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 0;text-decoration:none;font-size:.97rem}
 .card li a:hover{color:var(--brand)}
 .tag{flex:0 0 auto;font-size:.72rem;background:var(--warm);color:#7a6a3a;border-radius:999px;padding:2px 8px;white-space:nowrap}
-.more{margin-top:12px;border:0;background:none;color:var(--brand);font-weight:700;cursor:pointer;padding:8px 0;font-size:.95rem}
-.card li.extra{display:none}
+.more{display:inline-block;margin-top:12px;color:var(--brand);font-weight:700;text-decoration:none;padding:8px 0;font-size:.95rem}
+.more:hover{text-decoration:underline}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{color:var(--brand)}
 .card li.grp{border-top:0;font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.02em;padding:14px 0 2px}
 .card li.grp:first-child{padding-top:4px}
-.card.open li.extra{display:block}
 .pop{display:grid;gap:18px;grid-template-columns:1fr}
 .pop a{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;text-decoration:none;display:block}
 .pop a:hover{border-color:var(--brand)}
@@ -173,81 +174,24 @@ footer{padding-bottom:84px}
 <button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
 
 <script src="../assets/site.js" data-root="../"></script>
+<script src="../assets/situations-en.js"></script>
 <script>
-/* ===== Single source of truth: every menu, card, search result and footer list reads this. =====
-   To add a guide or a situation, edit only this block. */
-var SITUATIONS=[
- {id:"finding",name:"Finding a home",guides:[
-   {g:"Finding a home",t:"How to find an English-friendly real estate agent",k:"agent broker realtor"},
-   {g:"Finding a home",t:"Housing apps in Korea: what they do and where they fall short",k:"app zigbang dabang"},
-   {g:"Finding a home",t:"Viewing checklist: what to check before you say yes",k:"viewing visit checklist"},
-   {g:"Finding a home",t:"Your real monthly cost: deposit, rent, maintenance fee, agent fee",k:"cost budget fee deposit monthly rent"},
-   {g:"Finding a home",t:"What to do when your deposit is short",k:"deposit short wolse"},
-   {g:"Finding a home",t:"If a landlord refuses a foreign tenant",k:"refuse discrimination landlord"},
-   {g:"Signing the lease",t:"How to read a property registry (deungi-bu)",k:"registry deungibu mortgage ownership",hot:1,hotk:"Before you pay",hotd:"Check who owns the home and what debts are on it before you hand over a deposit."},
-   {g:"Signing the lease",t:"Reading your lease clause by clause",k:"lease contract clause terms"},
-   {g:"Signing the lease",t:"Questions to ask before you sign",k:"questions sign contract"},
-   {g:"Signing the lease",t:"Jeonse, wolse, banjeonse: what each lease type means",k:"jeonse wolse banjeonse types"},
-   {g:"Signing the lease",t:"Renewals and rent increases",k:"renewal rent increase"},
-   {g:"Signing the lease",t:"Deposit return guarantee and jeonse fraud warning signs",k:"guarantee fraud insurance hug"}]},
- {id:"moving",name:"Moving soon",guides:[
-   {g:"",t:"Moving types compared: basic, semi-packing, full-packing",k:"mover types packing yongdal"},
-   {g:"",t:"How to get a quote without surprise fees",k:"quote estimate extra fee",hot:1,hotk:"Moving",hotd:"What to confirm in writing so the price on moving day matches the price you were quoted."},
-   {g:"",t:"How to check that a mover is licensed",k:"license permit insurance mover"},
-   {g:"",t:"Moving day checklist, including photos to take",k:"moving day checklist photo"},
-   {g:"",t:"If something is damaged or lost",k:"damage lost claim compensation"},
-   {g:"",t:"English-friendly movers in the Seoul area",k:"english mover seoul"}]},
- {id:"settling",name:"Just moved in",guides:[
-   {g:"",t:"Report your new address within 15 days of moving in",k:"address report 15 days place of stay change alien registration jeonip",hot:1,hotk:"Deadline",hotd:"The step with a deadline and a fine. How to file it, where, and what it also protects."},
-   {g:"",t:"Getting a fixed date stamp to protect your deposit",k:"fixed date hwakjeong deposit protection"},
-   {g:"",t:"Talking to your landlord: example messages in English and Korean",k:"landlord message talk korean"}]},
- {id:"leaving",name:"Leaving Korea",guides:[
-   {g:"",t:"When and how to give notice to your landlord",k:"notice move out landlord"},
-   {g:"",t:"Getting your deposit back",k:"deposit return refund"},
-   {g:"",t:"What to do with your belongings: sell, donate, dispose",k:"sell donate bulky waste furniture"},
-   {g:"",t:"Shipping things home",k:"ship abroad international"},
-   {g:"",t:"Cancellation checklist: phone, utilities, bank",k:"cancel phone bank utilities checklist"},
-   {g:"",t:"Restoration costs and the move-out inspection",k:"restoration repair move out inspection"}]},
- {id:"life",name:"Daily life tips",tip:1,guides:[
-   {g:"Home life",t:"Sorting and recycling rules",k:"recycling sorting trash garbage"},
-   {g:"Home life",t:"What to do with food waste",k:"food waste"},
-   {g:"Home life",t:"Where to buy trash bags",k:"trash bag volume based"},
-   {g:"Home life",t:"How to report bulky waste",k:"bulky waste furniture"},
-   {g:"Home life",t:"How to read your maintenance fee bill",k:"maintenance fee bill statement"},
-   {g:"Home life",t:"Reading electricity, gas and water bills",k:"electricity gas water bill"},
-   {g:"Home life",t:"Setting up internet",k:"internet wifi setup"},
-   {g:"Apps and shopping",t:"How to use Danggeun (Karrot)",k:"danggeun karrot secondhand"},
-   {g:"Apps and shopping",t:"Online shopping in Korea",k:"online shopping coupang order"},
-   {g:"Apps and shopping",t:"Using delivery apps",k:"delivery app order"},
-   {g:"Apps and shopping",t:"Receiving parcels",k:"parcel delivery pickup"},
-   {g:"Neighborhood",t:"Public help lines for foreign residents (1345, 1372)",k:"help line 1345 1372 support"},
-   {g:"Neighborhood",t:"Using a hospital or pharmacy",k:"hospital pharmacy clinic"}]}
-];
-
 var $=function(s){return document.querySelector(s)};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 
 /* menus */
 
-/* situation cards (first 3 guides visible, rest expand; group labels shown when a situation has groups) */
+/* 상황 카드: 글은 처음 3개만 보이고, 전체 글은 카테고리 페이지에서 봐요 */
+var LANG=document.documentElement.lang.slice(0,2),GU=window.__GU||function(f){return f};
 $("#cards").innerHTML=SITUATIONS.map(function(s,i){
-  var li="",last=null;
-  s.guides.forEach(function(g,j){
-    var ex=j>=3?' extra':'';
-    if(g.g&&g.g!==last){li+='<li class="grp'+ex+'">'+esc(g.g)+'</li>';last=g.g}
-    li+='<li class="'+ex.trim()+'"><a href="#"><span>'+esc(g.t)+'</span><span class="tag">Coming soon</span></a></li>';
+  var li="",last=null,url=GU("cat-"+s.id+"-"+LANG+".html");
+  s.guides.slice(0,3).forEach(function(g){
+    if(g.g&&g.g!==last){li+='<li class="grp">'+esc(g.g)+'</li>';last=g.g}
+    li+='<li><a href="#"><span>'+esc(g.t)+'</span><span class="tag">Coming soon</span></a></li>';
   });
-  var more=s.guides.length>3?'<button class="more" type="button" data-n="'+s.guides.length+'" aria-expanded="false">Show all '+s.guides.length+' guides</button>':'';
   var badge=s.tip?'&#9733;':((i+1));
-  return '<div class="card" id="'+s.id+'"><div class="chead"><span class="n">'+badge+'</span><h3>'+esc(s.name)+'</h3></div><ul>'+li+'</ul>'+more+'</div>';
+  return '<div class="card" id="'+s.id+'"><div class="chead"><span class="n">'+badge+'</span><h3><a href="'+url+'">'+esc(s.name)+'</a></h3></div><ul>'+li+'</ul><a class="more" href="'+url+'">'+'View all '+s.guides.length+' guides'+'</a></div>';
 }).join("");
-document.querySelectorAll(".more").forEach(function(b){
-  b.addEventListener("click",function(){
-    var c=b.parentNode,open=c.classList.toggle("open");
-    b.setAttribute("aria-expanded",open);
-    b.textContent=open?"Show fewer":"Show all "+b.dataset.n+" guides";
-  });
-});
 
 /* hero path: one icon per situation, in order */
 var ICONS={

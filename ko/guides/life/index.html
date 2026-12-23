@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>생활 꿀팁 | K-Life Hub</title>
+<meta name="description" content="생활 꿀팁 관련 글을 한곳에 모았어요.">
+<link rel="stylesheet" href="../../../assets/common.css">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--fg:#1d2328;--sub:#5b6670;--line:#e3e0d8;--brand:#1f5f5b;--brand-d:#174845;--soft:#e8f1ef;--warm:#f4efe4;--r:14px}
+body{word-break:keep-all;overflow-wrap:break-word;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg);line-height:1.85;font-size:1.125rem;text-align:left;-webkit-text-size-adjust:100%}
+a{color:var(--brand)}
+.read{max-width:760px}
+.back{display:inline-block;margin:28px 0 0;font-size:.95rem;font-weight:700;text-decoration:none}
+.back:hover{text-decoration:underline}
+h1{font-size:1.7rem;line-height:1.35;margin:14px 0 6px}
+.count{margin:0 0 28px;color:var(--sub);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:7px 16px;font:inherit;font-size:.95rem;font-weight:600;cursor:pointer;line-height:1.5}
+.chip:hover{background:var(--soft)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.grp{margin:0 0 32px}
+.grp h2{margin:0 0 10px;font-size:1.05rem;line-height:1.4;color:var(--brand)}
+.grp ul{list-style:none;margin:0;padding:0;border:1.5px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden}
+.grp li{border-top:1px solid var(--line)}
+.grp li:first-child{border-top:0}
+.grp li a,.grp li div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;font-size:1rem;line-height:1.6;text-decoration:none;color:var(--fg)}
+.grp li a{font-weight:600}
+.grp li a:hover{background:var(--soft);color:var(--brand)}
+.grp li div{color:var(--sub)}
+.tag{flex:0 0 auto;font-size:.78rem;color:#8a6d2f;background:var(--warm);border-radius:999px;padding:2px 10px;line-height:1.6}
+@media(max-width:560px){.grp li a,.grp li div{padding:13px 14px}}
+</style>
+<link rel="canonical" href="https://www.klifehub.kr/ko/guides/life/">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="../../" aria-label="K-Life Hub"><img src="../../../assets/img/logo.png" alt="K-Life Hub"></a>
+    <span class="sp"></span>
+    <select class="lang" data-lang-page="cat_life"></select>
+  </div>
+</header>
+
+<main>
+<div class="wrap read">
+  <a class="back" href="../../">← 메인으로</a>
+  <h1 id="ttl">생활 꿀팁</h1>
+  <p class="count" id="cnt"></p>
+  <div class="chips" id="chips"></div>
+  <div id="list"></div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>소개</h4>
+        <a href="#">K-Life Hub 소개</a>
+        <a href="#">출처 확인 방식</a>
+        <a href="#">문의</a>
+      </div>
+    </div>
+    <div class="fine">K-Life Hub는 일반 정보를 제공하며 법률 자문이 아니에요. 결정하기 전에 각 글에 적힌 공식 출처를 확인하세요.</div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<script src="../../../assets/site.js" data-root="../../../"></script>
+<script src="../../../assets/situations-ko.js"></script>
+<script>
+(function(){
+var ID="life",KO="ko"==="ko",GU=window.__GU||function(f){return f};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+var sit=SITUATIONS.filter(function(s){return s.id===ID})[0];if(!sit)return;
+var T=KO?{all:"전체",n:"글 %N개",soon:"준비 중"}:{all:"All",n:"%N guides",soon:"Coming soon"};
+var cnt=document.getElementById("cnt");cnt.textContent=T.n.replace("%N",sit.guides.length);
+var groups=[],map={};
+sit.guides.forEach(function(g){var k=g.g||"";if(!(k in map)){map[k]=[];groups.push(k)}map[k].push(g)});
+var named=groups.filter(function(k){return k});
+var chips=document.getElementById("chips");
+if(named.length>1){
+  chips.innerHTML='<button type="button" class="chip on" data-g="">'+T.all+'</button>'+named.map(function(k){return '<button type="button" class="chip" data-g="'+esc(k)+'">'+esc(k)+'</button>'}).join("");
+}else chips.style.display="none";
+function draw(f){
+  document.getElementById("list").innerHTML=groups.filter(function(k){return !f||k===f}).map(function(k){
+    return '<section class="grp">'+(k?'<h2>'+esc(k)+'</h2>':'')+'<ul>'+map[k].map(function(g){
+      return g.u?'<li><a href="'+GU(g.u)+'">'+esc(g.t)+'</a></li>':'<li><div><span>'+esc(g.t)+'</span><span class="tag">'+T.soon+'</span></div></li>';
+    }).join("")+'</ul></section>';
+  }).join("");
+}
+draw("");
+chips.addEventListener("click",function(e){
+  var b=e.target.closest(".chip");if(!b)return;
+  chips.querySelectorAll(".chip").forEach(function(c){c.classList.toggle("on",c===b)});
+  draw(b.getAttribute("data-g"));
+});
+})();
+</script>
+</body>
+</html>
