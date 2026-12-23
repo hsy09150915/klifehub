@@ -18,9 +18,6 @@ h2{font-size:1.55rem;margin-bottom:10px}
 .travel{flex:0 0 auto;white-space:nowrap;text-decoration:none;font-size:.9rem;font-weight:700;color:var(--brand);padding:8px 4px;border-bottom:2px solid transparent}
 .travel:hover{border-bottom-color:currentColor}
 .logo small{font-weight:600;color:var(--sub);margin-left:4px}
-nav.pc{display:none;gap:4px;margin-left:12px;flex:1}
-nav.pc a{padding:8px 8px;border-radius:999px;text-decoration:none;font-size:.92rem;white-space:nowrap}
-nav.pc a:hover{background:var(--soft)}
 .hero{padding:44px 0 44px;background:linear-gradient(180deg,var(--soft),var(--bg))}
 .hero h1{font-size:2rem;max-width:720px;margin-bottom:26px}
 .hero p{color:var(--sub);max-width:600px;margin:0 0 26px}
@@ -65,8 +62,16 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
   .pop{grid-template-columns:repeat(3,1fr)}
 }
 @media(min-width:980px){.cards{grid-template-columns:repeat(3,1fr)}}
+.pcpath{display:none;flex:1;margin-left:28px;min-width:0}
 @media(min-width:1160px){
-  nav.pc{display:flex}
+  .pcpath{display:block}
+  .pcpath .path{max-width:640px;margin:0;padding:8px 0;align-items:center}
+  .pcpath .chain::before{top:26px}
+  .pcpath .step{gap:2px;padding:4px 2px}
+  .pcpath .step .ic{width:44px;height:44px}
+  .pcpath .step .ic i{width:16px;height:16px;font-size:.6rem;top:-4px;right:-4px}
+  .pcpath .step b{font-size:.78rem}
+  .pcpath .vsep{min-height:56px;margin:0 8px}
 }
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ask{font-size:1.05rem;font-weight:700;color:var(--brand);margin:0 0 22px}
@@ -88,8 +93,6 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
 @media(min-width:720px){.hero h1{font-size:2.6rem}}
 @media(max-width:400px){.step b{font-size:.8rem}}
 @media(max-width:360px){.bar{gap:8px}.travel{font-size:.82rem;padding:8px 2px}.logo{font-size:1.02rem}}
-@media(min-width:1160px) and (max-width:1320px){.bar{gap:10px}nav.pc{margin-left:6px}nav.pc a{padding:8px 5px;font-size:.86rem}.travel{font-size:.85rem}}
-@media(max-width:420px){.travel .x{display:none}}
 header .wrap{max-width:1240px}
 footer{padding-bottom:84px}
 </style>
@@ -100,7 +103,7 @@ footer{padding-bottom:84px}
 <header>
   <div class="wrap bar">
     <a class="logo" href="#top" id="top" aria-label="K-Life Hub"><img src="../assets/img/logo.png" alt="K-Life Hub"></a>
-    <nav class="pc" id="pcnav" aria-label="주요 메뉴"></nav>
+    <div class="pcpath" id="pcpath"></div>
     <span class="sp"></span>
     <a class="travel" href="https://k-rambles.com" target="_blank" rel="noopener">여행 정보 &#8599;</a>
     <select class="lang" data-lang-page="home"></select>
@@ -111,6 +114,7 @@ footer{padding-bottom:84px}
 <div class="hero">
   <div class="wrap">
     <h1 class="sr">한국 생활, 집 구하기부터 정착까지 쉽게 안내해요.</h1>
+    <span id="pathhome"></span>
     <nav class="path" id="path" aria-label="지금 어느 단계인가요?"></nav>
     <div class="search">
       <input id="q" type="search" placeholder="글 검색 (예: 보증금, 계약서, 이사)" aria-label="글 검색" autocomplete="off">
@@ -211,7 +215,6 @@ var $=function(s){return document.querySelector(s)};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 
 /* menus */
-$("#pcnav").innerHTML=SITUATIONS.map(function(s){return '<a href="#'+s.id+'">'+esc(s.name)+'</a>'}).join("");
 
 /* situation cards (first 3 guides visible, rest expand; group labels shown when a situation has groups) */
 $("#cards").innerHTML=SITUATIONS.map(function(s,i){
@@ -270,6 +273,10 @@ $("#q").addEventListener("input",function(e){
 
 
 /* back to top */
+/* 컴퓨터 화면에서는 아이콘 줄을 머리말로 올림 */
+(function(){var mq=window.matchMedia("(min-width:1160px)"),p=document.getElementById("path"),h=document.getElementById("pathhome"),t=document.getElementById("pcpath");
+function place(){if(mq.matches){t.appendChild(p)}else{h.parentNode.insertBefore(p,h.nextSibling)}}
+place();if(mq.addEventListener)mq.addEventListener("change",place);else mq.addListener(place)})();
 </script>
 </body>
 </html>
