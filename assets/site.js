@@ -69,7 +69,7 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
     for(var i=0;i<els.length;i++)els[i].style.zoom=z===1?"":String(z);
     /* 아이콘 줄은 너무 커지면 화면을 넘으므로 1.15배까지만 */
     var ps=document.querySelectorAll(".path");
-    for(var j=0;j<ps.length;j++)ps[j].style.zoom=z>1.15?String(1.15/z):"";
+    for(var j=0;j<ps.length;j++){ps[j].style.zoom=z>1.15?String(1.15/z):"";ps[j].classList.toggle("big",z>1&&window.innerWidth<720)}
     if(box){var bs=box.children;bs[0].disabled=cur===0;bs[1].disabled=cur===FS.levels.length-1}
   }
   var bar=document.querySelector(".bar");if(!bar){apply();return}
@@ -82,7 +82,7 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
   box.children[0].addEventListener("click",function(){if(cur>0){cur--;save()}});
   box.children[1].addEventListener("click",function(){if(cur<FS.levels.length-1){cur++;save()}});
   function save(){try{localStorage.setItem(FS.key,String(cur))}catch(x){}apply()}
-  apply();
+  apply();window.addEventListener("resize",apply);
 })();
 
 /* ===== 글 속 용어를 누르면 뜨는 팝업 =====

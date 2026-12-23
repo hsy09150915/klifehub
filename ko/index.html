@@ -75,6 +75,14 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
   .pcpath .step b{font-size:.78rem}
   .pcpath .vsep{min-height:56px;margin:0 8px}
 }
+.hero{padding-bottom:20px}
+#situations{padding-top:20px}
+@media(max-width:719px){
+  .path.big{flex-wrap:wrap;row-gap:14px}
+  .path.big .chain{flex:0 0 100%}
+  .path.big .vsep{display:none}
+  .path.big>.step{flex:0 0 50%}
+}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ask{font-size:1.05rem;font-weight:700;color:var(--brand);margin:0 0 22px}
 .path{display:flex;align-items:flex-start;max-width:720px;margin-bottom:34px}
@@ -129,7 +137,7 @@ footer{padding-bottom:84px}
 
 <section id="situations">
   <div class="wrap">
-    <h2 style="margin-bottom:22px">상황별 안내</h2>
+    <h2 style="margin-bottom:22px">상황별 유용한 정보</h2>
     <div class="cards" id="cards"></div>
   </div>
 </section>
@@ -252,7 +260,7 @@ function stepHtml(s,badge,extra){
 }
 var chain=SITUATIONS.filter(function(s){return !s.tip}).map(function(s,i){return stepHtml(s,"","")}).join("");
 var tips=SITUATIONS.filter(function(s){return s.tip}).map(function(s){return stepHtml(s,""," tip")}).join("");
-var glStep='<a class="step" href="'+document.getElementById("glosslink").getAttribute("href")+'"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/>'+'</svg></span><b>용어 사전</b></a>';
+var glStep='<a class="step" href="'+document.getElementById("glosslink").getAttribute("href")+'"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><g stroke-width="1.1"><path d="M9 8h6"/><path d="M9 11.5h6"/><path d="M9 15h4"/></g>'+'</svg></span><b>용어 사전</b></a>';
 $("#path").innerHTML='<div class="chain">'+chain+'</div><span class="vsep" aria-hidden="true"></span>'+glStep+tips;
 $("#path").addEventListener("click",function(e){
   var a=e.target.closest(".step");if(!a)return;
