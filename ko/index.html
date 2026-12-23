@@ -83,6 +83,12 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
   .path.big .vsep{display:none}
   .path.big>.step{flex:0 0 50%}
 }
+@media(max-width:380px){
+  .path{flex-wrap:wrap;row-gap:14px}
+  .path .chain{flex:0 0 100%}
+  .path .vsep{display:none}
+  .path>.step{flex:0 0 50%}
+}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ask{font-size:1.05rem;font-weight:700;color:var(--brand);margin:0 0 22px}
 .path{display:flex;align-items:flex-start;max-width:720px;margin-bottom:34px}
@@ -94,7 +100,7 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
 .step .ic{position:relative;width:clamp(44px,13vw,72px);height:clamp(44px,13vw,72px);border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);display:flex;align-items:center;justify-content:center;transition:background .15s,color .15s}
 .step .ic svg{width:66%;height:66%}
 .step .ic i{position:absolute;top:-6px;right:-6px;width:20px;height:20px;border-radius:50%;background:var(--brand);color:#fff;font-style:normal;font-size:.7rem;font-weight:800;display:flex;align-items:center;justify-content:center}
-.step b{font-size:.9rem;line-height:1.25;white-space:normal}
+.step b{font-size:.9rem;line-height:1.25;white-space:normal;word-break:keep-all}
 .step.tip .ic{border-style:dashed}
 .step:hover .ic,.step:focus-visible .ic{background:var(--brand);color:#fff}
 .step:hover .ic i,.step:focus-visible .ic i{background:#fff;color:var(--brand)}
@@ -102,7 +108,7 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
 @keyframes fl{0%{box-shadow:0 0 0 0 rgba(31,95,91,.5)}40%{box-shadow:0 0 0 8px rgba(31,95,91,.25)}100%{box-shadow:0 0 0 0 rgba(31,95,91,0)}}
 @media(min-width:720px){.hero h1{font-size:2.6rem}}
 @media(max-width:400px){.step b{font-size:.74rem}}
-@media(max-width:340px){.step b{font-size:.68rem}.step .ic{width:38px;height:38px}.chain::before{top:19px}.vsep{margin:0 2px}.path>.step{padding:0}}
+@media(max-width:340px){.step b{font-size:.68rem}.step .ic{width:38px;height:38px}.chain::before{top:19px}.vsep{margin:0 2px}.path>.step{padding:0 4px}}
 @media(max-width:360px){.bar{gap:8px}.travel{font-size:.82rem;padding:8px 2px}.logo{font-size:1.02rem}}
 footer{padding-bottom:84px}
 </style>

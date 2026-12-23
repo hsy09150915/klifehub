@@ -83,6 +83,12 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
   .path.big .vsep{display:none}
   .path.big>.step{flex:0 0 50%}
 }
+@media(max-width:380px){
+  .path{flex-wrap:wrap;row-gap:14px}
+  .path .chain{flex:0 0 100%}
+  .path .vsep{display:none}
+  .path>.step{flex:0 0 50%}
+}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ask{font-size:1.05rem;font-weight:700;color:var(--brand);margin:0 0 22px}
 .path{display:flex;align-items:flex-start;max-width:720px;margin-bottom:34px}
