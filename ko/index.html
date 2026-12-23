@@ -64,7 +64,8 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
 @media(min-width:980px){.cards{grid-template-columns:repeat(3,1fr)}}
 .pcpath{display:none;flex:1;margin-left:28px;min-width:0}
 @media(min-width:1160px){
-  .pcpath{display:block}
+  .pcpath{display:block;flex:0 0 540px;margin-left:36px}
+  html[lang=ko] .pcpath .step b{white-space:nowrap}
   .pcpath .path{max-width:640px;margin:0;padding:8px 0;align-items:center}
   .pcpath .chain::before{top:26px}
   .pcpath .step{gap:2px;padding:4px 2px}
