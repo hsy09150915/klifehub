@@ -26,10 +26,8 @@ h2{font-size:1.55rem;margin-bottom:10px}
 .sbtn{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--brand);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
 .sbtn svg{width:22px;height:22px}
 .sbtn:hover,.sbtn:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand)}
-.search input{display:none;flex:1;min-width:0}
-.search.open input{display:block}
-.search.open .sbtn{background:var(--brand);color:#fff;border-color:var(--brand)}
-.search input{width:100%;padding:11px 16px;border:1.5px solid var(--line);border-radius:999px;font-size:1rem;background:var(--card);color:var(--fg)}
+.search input{flex:1;min-width:0}
+.search input{width:100%;padding:11px 18px;border:1.5px solid var(--line);border-radius:999px;font-size:1rem;background:var(--card);color:var(--fg)}
 .search input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
 #results{max-width:480px;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);display:none;overflow:hidden}
 #results.on{display:block}
@@ -120,8 +118,8 @@ footer{padding-bottom:84px}
     <span id="pathhome"></span>
     <nav class="path" id="path" aria-label="Where are you in your housing journey?"></nav>
     <div class="search">
-      <button type="button" class="sbtn" id="sbtn" aria-label="Open search" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
       <input id="q" type="search" placeholder="Search guides" aria-label="Search guides" autocomplete="off">
+      <button type="button" class="sbtn" id="sbtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
     </div>
     <div id="results" role="listbox"></div>
   </div>
@@ -277,12 +275,8 @@ $("#q").addEventListener("input",function(e){
 (function(){var mq=window.matchMedia("(min-width:1160px)"),p=document.getElementById("path"),h=document.getElementById("pathhome"),t=document.getElementById("pcpath");
 function place(){if(mq.matches){t.appendChild(p)}else{h.parentNode.insertBefore(p,h.nextSibling)}}
 place();if(mq.addEventListener)mq.addEventListener("change",place);else mq.addListener(place)})();
-/* 돋보기를 누르면 검색창이 열림 */
-(function(){var w=document.querySelector(".search"),b=document.getElementById("sbtn"),q=document.getElementById("q"),r=document.getElementById("results");
-function set(o){w.classList.toggle("open",o);b.setAttribute("aria-expanded",o?"true":"false");if(o){q.focus()}else{q.value="";r.className="";r.innerHTML=""}}
-b.addEventListener("click",function(){set(!w.classList.contains("open"))});
-q.addEventListener("keydown",function(e){if(e.key==="Escape"){set(false);b.focus()}});
-})();
+/* 돋보기를 누르면 입력창으로 이동 */
+document.getElementById("sbtn").addEventListener("click",function(){var q=document.getElementById("q");q.focus();q.dispatchEvent(new Event("input"))});
 </script>
 </body>
 </html>
