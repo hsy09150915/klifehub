@@ -176,3 +176,10 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
   });
   load(function(){});
 })();
+
+/* ===== 맨 위로 버튼 (모든 페이지 공통) ===== */
+(function(){var b=document.getElementById("totop");if(!b)return;
+  function chk(){b.classList.toggle("show",window.scrollY>500)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+})();
