@@ -191,8 +191,7 @@ var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&
 var LANG=document.documentElement.lang.slice(0,2),GU=window.__GU||function(f){return f};
 $("#cards").innerHTML=SITUATIONS.map(function(s,i){
   var li="",last=null,url=GU("cat-"+s.id+"-"+LANG+".html");
-  s.guides.slice(0,3).forEach(function(g){
-    if(g.g&&g.g!==last){li+='<li class="grp">'+esc(g.g)+'</li>';last=g.g}
+  __sortGuides(s.guides).slice(0,3).forEach(function(g){
     li+='<li><a href="'+(g.u?GU(g.u):'#')+'"><span>'+esc(g.t)+'</span>'+(g.u?'':'<span class="tag">준비 중</span>')+'</a></li>';
   });
   var badge=s.tip?'&#9733;':((i+1));

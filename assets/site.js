@@ -3,6 +3,12 @@
    번역본 추가: pages 의 해당 글에 언어 코드와 파일 이름 추가
    각 페이지는 <select class="lang" data-lang-page="글이름"></select> 한 줄만 있으면 됩니다. */
 window.__GU=function(f){var M={"ko.html":__ROOT+"ko/","index.html":__ROOT+"en/","glossary-ko.html":__ROOT+"ko/glossary/","guide-stay-ko.html":__ROOT+"ko/housing/stay/","guide-lodging-ko.html":__ROOT+"ko/housing/lodging/","guide-agent-ko.html":__ROOT+"ko/housing/agent/","guide-house-ko.html":__ROOT+"ko/housing/house-types/","guide-app-ko.html":__ROOT+"ko/housing/apps/","cat-finding-ko.html":__ROOT+"ko/guides/finding/","cat-moving-ko.html":__ROOT+"ko/guides/moving/","cat-settling-ko.html":__ROOT+"ko/guides/settling/","cat-leaving-ko.html":__ROOT+"ko/guides/leaving/","cat-life-ko.html":__ROOT+"ko/guides/life/","cat-finding-en.html":__ROOT+"en/guides/finding/","cat-moving-en.html":__ROOT+"en/guides/moving/","cat-settling-en.html":__ROOT+"en/guides/settling/","cat-leaving-en.html":__ROOT+"en/guides/leaving/","cat-life-en.html":__ROOT+"en/guides/life/"};return M[f]||f};
+/* 글 정렬: 날짜(d)가 있는 글은 최신이 위, 날짜가 없는 글("준비 중")은 계획한 순서대로 그 아래 */
+window.__sortGuides=function(list){
+  var a=list.filter(function(g){return g.d}),b=list.filter(function(g){return !g.d});
+  a=a.map(function(g,i){return {g:g,i:i}}).sort(function(x,y){return x.g.d<y.g.d?1:x.g.d>y.g.d?-1:x.i-y.i}).map(function(o){return o.g});
+  return a.concat(b);
+};
 var __ROOT=(document.currentScript&&document.currentScript.getAttribute("data-root"))||"";
 (function(){
 var SITE={
