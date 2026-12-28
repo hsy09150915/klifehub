@@ -53,7 +53,7 @@ ol.steps li p{margin:0}
 .srclist{margin:0;padding:0 0 0 24px;font-size:.93rem;line-height:1.8}
 .srclist li{margin:0 0 14px;padding-left:4px}
 .srclist small{display:block;color:var(--sub);word-break:break-all}
-footer{background:#14201f;color:#c9d3d1;padding:48px 0 84px;margin-top:80px;line-height:1.65}
+footer{background:#eef4f1;color:#33413f;padding:48px 0 84px;margin-top:80px;line-height:1.65}
 .srcbox{margin:48px 0 0}
 .srcbox>summary{cursor:pointer;font-size:.95rem;font-weight:600;color:var(--muted,#6b6b6b);padding:10px 0}
 .srcbox[open]>summary{margin-bottom:12px}

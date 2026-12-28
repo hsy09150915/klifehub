@@ -13,24 +13,22 @@ header{background:rgba(255,255,255,.96)}
 body{word-break:keep-all;overflow-wrap:break-word;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg);line-height:1.85;font-size:1.125rem;text-align:left;-webkit-text-size-adjust:100%}
 a{color:var(--brand)}
 .read{max-width:760px}
-h1{font-size:1.7rem;line-height:1.35;margin:36px 0 6px}
-.count{margin:0 0 28px;color:var(--sub);font-size:.95rem}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 36px}
-.chip{border:1.5px solid var(--line);background:var(--btn);color:var(--fg);border-radius:999px;padding:7px 16px;font:inherit;font-size:.95rem;font-weight:600;cursor:pointer;line-height:1.5}
+h1{font-size:1.3rem;line-height:1.35;margin:20px 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
+.chip{border:1.5px solid var(--line);background:var(--btn);color:var(--fg);border-radius:999px;padding:3px 12px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;line-height:1.5}
 .chip:hover{border-color:var(--brand)}
 .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
 .blk{margin:0 0 40px}
 .blk h2{margin:0 0 12px;font-size:1.05rem;line-height:1.4;color:var(--brand);display:flex;align-items:baseline;gap:8px}
-.blk h2 span{font-size:.88rem;font-weight:400;color:var(--sub)}
 .blk ul{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--r);background:var(--cardbg);overflow:hidden}
 .blk li{border-top:1px solid var(--line)}
 .blk li:first-child{border-top:0}
 .blk li a,.blk li div{display:block;padding:16px 20px;text-decoration:none;color:var(--fg)}
 .blk li a:hover{background:var(--soft)}
-.tt{display:block;font-size:1.02rem;line-height:1.55;font-weight:700}
+.tt{display:block;font-size:.93rem;line-height:1.55;font-weight:700}
 .blk li a:hover .tt{color:var(--brand)}
 .blk li div .tt{font-weight:500;color:var(--sub)}
-.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:6px;font-size:.84rem;line-height:1.5;color:var(--sub)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:5px;font-size:.77rem;line-height:1.5;color:var(--sub)}
 .gtag{background:#fff;border-radius:999px;padding:1px 10px;color:var(--brand);font-weight:600}
 .tag{background:#fff;border-radius:999px;padding:1px 10px;color:#8a6d2f}
 @media(max-width:560px){.blk li a,.blk li div{padding:14px 16px}}
@@ -49,7 +47,6 @@ h1{font-size:1.7rem;line-height:1.35;margin:36px 0 6px}
 <main>
 <div class="wrap read">
   <h1 id="ttl">Finding a home</h1>
-  <p class="count" id="cnt"></p>
   <div class="chips" id="chips"></div>
   <div id="list"></div>
 </div>
@@ -77,11 +74,10 @@ h1{font-size:1.7rem;line-height:1.35;margin:36px 0 6px}
 var ID="finding",KO="en"==="ko",GU=window.__GU||function(f){return f};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 var sit=SITUATIONS.filter(function(s){return s.id===ID})[0];if(!sit)return;
-var T=KO?{all:"전체",done:"올라온 글",soon:"준비 중인 글",tag:"준비 중",cnt:"글 %N개, 올라온 글 %D개, 준비 중 %S개",cnt0:"글 %N개, 모두 준비 중이에요"}:
-         {all:"All",done:"Published",soon:"Coming soon",tag:"Coming soon",cnt:"%N guides, %D published, %S coming soon",cnt0:"%N guides, all coming soon"};
+var T=KO?{all:"전체",tag:"준비 중"}:
+         {all:"All",tag:"Coming soon"};
 var fmt=function(d){var m=d.match(/^(\d+)-(\d+)-(\d+)/);return m?(KO?m[1]+"."+m[2]+"."+m[3]:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m[2]-1]+" "+(+m[3])+", "+m[1]):""};
 var all=__sortGuides(sit.guides),nd=all.filter(function(g){return g.d}).length;
-document.getElementById("cnt").textContent=(nd?T.cnt:T.cnt0).replace("%N",all.length).replace("%D",nd).replace("%S",all.length-nd);
 var named=[];all.forEach(function(g){if(g.g&&named.indexOf(g.g)<0)named.push(g.g)});
 var chips=document.getElementById("chips");
 if(named.length>1){
@@ -92,10 +88,10 @@ function row(g){
   if(g.u)return '<li><a href="'+GU(g.u)+'"><span class="tt">'+esc(g.t)+'</span><span class="meta">'+gt+'<span class="dt">'+fmt(g.d||"")+'</span></span></a></li>';
   return '<li><div><span class="tt">'+esc(g.t)+'</span><span class="meta">'+gt+'<span class="tag">'+T.tag+'</span></span></div></li>';
 }
-function blk(title,list){return list.length?'<section class="blk"><h2>'+title+'<span>'+list.length+'</span></h2><ul>'+list.map(row).join("")+'</ul></section>':''}
+function blk(list){return list.length?'<section class="blk"><ul>'+list.map(row).join("")+'</ul></section>':''}
 function draw(f){
   var l=all.filter(function(g){return !f||g.g===f});
-  document.getElementById("list").innerHTML=blk(T.done,l.filter(function(g){return g.d}))+blk(T.soon,l.filter(function(g){return !g.d}));
+  document.getElementById("list").innerHTML=blk(l);
 }
 draw("");
 chips.addEventListener("click",function(e){
