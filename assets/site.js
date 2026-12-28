@@ -36,8 +36,9 @@ var SITE={
   }
 };
 
-var css=".lang{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-size:.9rem;color:var(--fg)}"
- +"@media(max-width:719px){.lang{padding:6px 6px;font-size:.82rem;width:86px;text-overflow:ellipsis}}"
+var css=".lang{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 12px;height:36px;box-sizing:border-box;font-size:.86rem;color:var(--fg)}"
+ +"@media(max-width:719px){.lang{padding:0 6px;width:86px;text-overflow:ellipsis}}"
+ +"@media(max-width:560px){.lang{height:34px;font-size:.8rem}}"
  +"@media(max-width:340px){.lang{width:78px}}";
 var st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
 
@@ -61,7 +62,7 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
 (function(){
   var cs=document.createElement("style");
   cs.textContent=".fs{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--card);overflow:hidden;flex:0 0 auto}"
-   +".fs button{border:0;background:none;color:var(--fg);font-family:inherit;font-weight:700;line-height:1;padding:0;width:34px;height:34px;cursor:pointer;font-size:.85rem}"
+   +".fs button{border:0;background:none;color:var(--fg);font-family:inherit;font-weight:700;line-height:1;padding:0;width:34px;height:34px;cursor:pointer;font-size:.86rem}"
    +".fs button+button{border-left:1px solid var(--line)}"
    +".fs button:hover:not(:disabled){background:var(--soft);color:var(--brand)}"
    +".fs button:disabled{color:#b5bbc0;cursor:default}"
