@@ -6,6 +6,7 @@ a.gl{color:inherit;text-decoration:underline dotted var(--brand);text-underline-
 a.gl:hover{color:var(--brand)}
 .read{max-width:720px}
 h1{font-size:1.3rem;line-height:1.35;margin:40px 0 14px}
+.heroimg{margin:0 0 36px}.heroimg img{display:block;width:100%;height:auto;border-radius:var(--r)}
 .stamp{color:var(--sub);font-size:.77rem;margin:0 0 36px}
 h2{font-size:1.05rem;line-height:1.4;margin:72px 0 20px}
 p{margin:0 0 22px}
