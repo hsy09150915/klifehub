@@ -81,7 +81,9 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
     for(var i=0;i<els.length;i++)els[i].style.zoom=z===1?"":String(z);
     /* 아이콘 줄은 너무 커지면 화면을 넘으므로 1.15배까지만 */
     var ps=document.querySelectorAll(".path");
-    for(var j=0;j<ps.length;j++){ps[j].style.zoom=z>1.15?String(1.15/z):"";ps[j].classList.toggle("big",z>1&&window.innerWidth<720)}
+    /* 휴대폰 폭(720 미만)에서는 아이콘 줄을 키우지 않아 항상 한 줄로 둡니다. 공간을 아끼기 위해서입니다. */
+    var phone=window.innerWidth<720;
+    for(var j=0;j<ps.length;j++){ps[j].style.zoom=phone?(z>1?String(1/z):""):(z>1.15?String(1.15/z):"");ps[j].classList.remove("big")}
     if(box){var bs=box.children;bs[0].disabled=cur===0;bs[1].disabled=cur===FS.levels.length-1}
   }
   var bar=document.querySelector(".bar");if(!bar){apply();return}
