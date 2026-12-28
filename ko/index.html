@@ -8,8 +8,8 @@
 <meta name="description" content="한국에 사는 외국인을 위한 쉬운 생활 안내예요. 집 구하기, 계약, 이사, 정착에 필요한 내용을 담았고, 모든 글에 공식 출처와 마지막 확인 날짜를 표시해요.">
 <link rel="stylesheet" href="../assets/common.css">
 <style>
-:root{--bg:#ebeee9;--card:#fff;--fg:#1d2328;--sub:#5b6670;--line:#e3e0d8;--brand:#1f5f5b;--brand-d:#174845;--soft:#e8f1ef;--warm:#f4efe4;--r:14px}
-header{background:rgba(235,238,233,.96)}
+:root{--bg:#fff;--cardbg:#eef4f1;--btn:#dcece6;--card:#fff;--fg:#1d2328;--sub:#5b6670;--line:#e3e0d8;--brand:#1f5f5b;--brand-d:#174845;--soft:#e8f1ef;--warm:#f4efe4;--r:14px}
+header{background:rgba(255,255,255,.96)}
 body{word-break:keep-all;overflow-wrap:break-word;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;background:var(--bg);color:var(--fg);line-height:1.65;font-size:1.0625rem;-webkit-text-size-adjust:100%}
 a{color:inherit}
 section{padding:56px 0}
@@ -19,16 +19,16 @@ h2{font-size:1.3rem;margin-bottom:10px}
 .travel{flex:0 0 auto;white-space:nowrap;text-decoration:none;font-size:.9rem;font-weight:700;color:var(--brand);padding:8px 4px;border-bottom:2px solid transparent}
 .travel:hover{border-bottom-color:currentColor}
 .logo small{font-weight:600;color:var(--sub);margin-left:4px}
-.hero{padding:44px 0 44px;background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hero{padding:44px 0 44px;background:var(--bg)}
 .hero h1{font-size:2rem;max-width:720px;margin-bottom:26px}
 .hero p{color:var(--sub);max-width:600px;margin:0 0 26px}
 .hero p.ask{color:var(--brand);margin:0 0 50px}
 .search{position:relative;max-width:480px;display:flex;align-items:center;gap:8px}
-.sbtn{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--brand);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.sbtn{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--btn);color:var(--brand);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
 .sbtn svg{width:22px;height:22px}
 .sbtn:hover,.sbtn:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand)}
 .search input{flex:1;min-width:0}
-.search input{width:100%;padding:11px 18px;border:1.5px solid var(--line);border-radius:999px;font-size:1rem;background:var(--card);color:var(--fg)}
+.search input{width:100%;padding:11px 18px;border:1.5px solid var(--line);border-radius:999px;font-size:1rem;background:var(--btn);color:var(--fg)}
 .search input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
 #results{max-width:480px;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);display:none;overflow:hidden}
 #results.on{display:block}
@@ -37,16 +37,16 @@ h2{font-size:1.3rem;margin-bottom:10px}
 #results small{display:block;color:var(--sub)}
 #results .none{padding:14px 16px;color:var(--sub)}
 .cards{display:grid;gap:18px;grid-template-columns:1fr}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.card{background:var(--cardbg);border:1px solid var(--line);border-radius:var(--r);padding:22px}
 .chead{display:flex;align-items:center;gap:12px;margin-bottom:10px}
-.card .n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:800;font-size:.9rem}
+.card .n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#fff;color:var(--brand);font-weight:800;font-size:.9rem}
 .card h3{font-size:1.15rem;margin:0}
 .card p{margin:0 0 14px;color:var(--sub);font-size:.95rem}
 .card ul{list-style:none;margin:0;padding:0}
 .card li{border-top:1px solid var(--line)}
 .card li a{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 0;text-decoration:none;font-size:.97rem}
 .card li a:hover{color:var(--brand)}
-.tag{flex:0 0 auto;font-size:.72rem;background:var(--warm);color:#7a6a3a;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.tag{flex:0 0 auto;font-size:.72rem;background:#fff;color:#7a6a3a;border-radius:999px;padding:2px 8px;white-space:nowrap}
 .more{display:inline-block;margin-top:12px;color:var(--brand);font-weight:700;text-decoration:none;padding:8px 0;font-size:.95rem}
 .more:hover{text-decoration:underline}
 .card h3 a{color:inherit;text-decoration:none}
@@ -54,7 +54,7 @@ h2{font-size:1.3rem;margin-bottom:10px}
 .card li.grp{border-top:0;font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.02em;padding:14px 0 2px}
 .card li.grp:first-child{padding-top:4px}
 .pop{display:grid;gap:18px;grid-template-columns:1fr}
-.pop a{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;text-decoration:none;display:block}
+.pop a{background:var(--cardbg);border:1px solid var(--line);border-radius:var(--r);padding:22px;text-decoration:none;display:block}
 .pop a:hover{border-color:var(--brand)}
 .pop b{display:block;font-size:1.08rem;margin:8px 0 6px}
 .pop span.k{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.02em}
@@ -100,7 +100,7 @@ footer{background:#14201f;color:#c9d3d1;padding:48px 0 36px;margin-top:24px}
 .path>.step{flex:1}
 .chain::before{content:"";position:absolute;top:clamp(22px,6.5vw,36px);left:12.5%;right:12.5%;border-top:2px dashed #b9cfcb;z-index:0}
 .step{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;text-align:center;padding:0 2px}
-.step .ic{position:relative;width:clamp(44px,13vw,72px);height:clamp(44px,13vw,72px);border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);display:flex;align-items:center;justify-content:center;transition:background .15s,color .15s}
+.step .ic{position:relative;width:clamp(44px,13vw,72px);height:clamp(44px,13vw,72px);border-radius:50%;background:var(--btn);border:2px solid var(--brand);color:var(--brand);display:flex;align-items:center;justify-content:center;transition:background .15s,color .15s}
 .step .ic svg{width:66%;height:66%}
 .step .ic i{position:absolute;top:-6px;right:-6px;width:20px;height:20px;border-radius:50%;background:var(--brand);color:#fff;font-style:normal;font-size:.7rem;font-weight:800;display:flex;align-items:center;justify-content:center}
 .step b{font-size:.9rem;line-height:1.25;white-space:normal;word-break:keep-all}
