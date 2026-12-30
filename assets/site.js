@@ -2,7 +2,7 @@
    언어 추가: langs 에 한 줄 추가, soon 에 "준비 중" 문구 추가
    번역본 추가: pages 의 해당 글에 언어 코드와 파일 이름 추가
    각 페이지는 <select class="lang" data-lang-page="글이름"></select> 한 줄만 있으면 됩니다. */
-window.__GU=function(f){var M={"ko.html":__ROOT+"ko/","index.html":__ROOT+"en/","glossary-ko.html":__ROOT+"ko/glossary/","guide-stay-ko.html":__ROOT+"ko/housing/stay/","guide-lodging-ko.html":__ROOT+"ko/housing/lodging/","guide-agent-ko.html":__ROOT+"ko/housing/agent/","guide-house-ko.html":__ROOT+"ko/housing/house-types/","guide-docs-ko.html":__ROOT+"ko/housing/documents/","guide-app-ko.html":__ROOT+"ko/housing/apps/","cat-finding-ko.html":__ROOT+"ko/guides/finding/","cat-moving-ko.html":__ROOT+"ko/guides/moving/","cat-settling-ko.html":__ROOT+"ko/guides/settling/","cat-leaving-ko.html":__ROOT+"ko/guides/leaving/","cat-life-ko.html":__ROOT+"ko/guides/life/","cat-finding-en.html":__ROOT+"en/guides/finding/","cat-moving-en.html":__ROOT+"en/guides/moving/","cat-settling-en.html":__ROOT+"en/guides/settling/","cat-leaving-en.html":__ROOT+"en/guides/leaving/","cat-life-en.html":__ROOT+"en/guides/life/"};return M[f]||f};
+window.__GU=function(f){var M={"ko.html":__ROOT+"ko/","index.html":__ROOT+"en/","glossary-ko.html":__ROOT+"ko/glossary/","guide-stay-ko.html":__ROOT+"ko/housing/stay/","guide-lodging-ko.html":__ROOT+"ko/housing/lodging/","guide-agent-ko.html":__ROOT+"ko/housing/agent/","guide-house-ko.html":__ROOT+"ko/housing/house-types/","guide-docs-ko.html":__ROOT+"ko/housing/documents/","guide-contract-ko.html":__ROOT+"ko/housing/contract/","guide-report-ko.html":__ROOT+"ko/housing/report/","guide-app-ko.html":__ROOT+"ko/housing/apps/","cat-finding-ko.html":__ROOT+"ko/guides/finding/","cat-moving-ko.html":__ROOT+"ko/guides/moving/","cat-settling-ko.html":__ROOT+"ko/guides/settling/","cat-leaving-ko.html":__ROOT+"ko/guides/leaving/","cat-life-ko.html":__ROOT+"ko/guides/life/","cat-finding-en.html":__ROOT+"en/guides/finding/","cat-moving-en.html":__ROOT+"en/guides/moving/","cat-settling-en.html":__ROOT+"en/guides/settling/","cat-leaving-en.html":__ROOT+"en/guides/leaving/","cat-life-en.html":__ROOT+"en/guides/life/"};return M[f]||f};
 /* 글 정렬: 날짜(d)가 있는 글은 최신이 위, 날짜가 없는 글("준비 중")은 계획한 순서대로 그 아래 */
 window.__sortGuides=function(list){
   var a=list.filter(function(g){return g.d}),b=list.filter(function(g){return !g.d});
@@ -28,6 +28,8 @@ var SITE={
     agent:{ko:__ROOT+"ko/housing/agent/"},
     house:{ko:__ROOT+"ko/housing/house-types/"},
     docs:{ko:__ROOT+"ko/housing/documents/"},
+    contract:{ko:__ROOT+"ko/housing/contract/"},
+    report:{ko:__ROOT+"ko/housing/report/"},
     app:{ko:__ROOT+"ko/housing/apps/"},
     cat_finding:{ko:__ROOT+"ko/guides/finding/",en:__ROOT+"en/guides/finding/"},
     cat_moving:{ko:__ROOT+"ko/guides/moving/",en:__ROOT+"en/guides/moving/"},
@@ -106,7 +108,7 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
    팝업 아래의 링크로 사전 페이지에 갈 수 있습니다. 자바스크립트가 꺼져 있으면 원래대로 사전 페이지로 이동합니다. */
 (function(){
   var SEL='a.gl[href*="glossary/#"]';
-  if(!document.querySelector(SEL))return;
+  if(!document.querySelector(SEL)&&!document.querySelector('.sample [data-ex]'))return;
   var lang=(document.documentElement.lang||"ko").slice(0,2);
   var T={ko:{close:"닫기",more:"용어 사전에서 자세히 보기",moreRows:"용어 사전에서 등기부 예시와 함께 보기",see:"함께 보기"},
          en:{close:"Close",more:"See in the glossary",moreRows:"See in the glossary with a sample",see:"See also"}}[lang]||{close:"Close",more:"See in the glossary",moreRows:"See in the glossary",see:"See also"};
@@ -125,7 +127,8 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
    +".glp .w{background:#fbeeea;border-left:4px solid #9a3b2e;border-radius:8px;padding:12px 16px;margin:0 0 16px;font-size:.86rem}"
    +".glp .w b{display:block;color:#9a3b2e;margin-bottom:2px}"
    +".glp .more{display:block;margin-top:20px;padding:14px 16px;border-radius:12px;background:#e8f1ef;color:#1f5f5b;font-weight:700;text-decoration:none;text-align:center;line-height:1.5}"
-   +".glp .more:hover{background:#d5e6e2}";
+   +".glp .more:hover{background:#d5e6e2}"
+   +".glp .pts{list-style:none;margin:0 0 12px;padding:0}.glp .pts li{position:relative;padding:0 0 0 20px;margin:0 0 10px}.glp .pts li::before{content:\"\";position:absolute;left:3px;top:.72em;width:7px;height:7px;border-radius:50%;background:#1f5f5b}";
   var st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
   var back=document.createElement("div");back.className="glp-back";
   var box=document.createElement("div");box.className="glp";box.setAttribute("role","dialog");box.setAttribute("aria-modal","true");box.setAttribute("aria-live","polite");
@@ -144,6 +147,10 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
     });
   }
   function fill(t){
+    if(t.custom){
+      var hc='<div class="hd"><h3>'+esc(t.id)+'</h3><button type="button" class="x" aria-label="'+T.close+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>'+t.html;
+      box.innerHTML=hc;box.scrollTop=0;return;
+    }
     var rows=t.rows||t.full;
     var h='<div class="hd"><h3>'+esc(t.id)+'</h3><button type="button" class="x" aria-label="'+T.close+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>';
     h+='<p class="s">'+lk(t.short)+'</p>';
@@ -189,6 +196,27 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
     try{h=decodeURIComponent(h)}catch(x){}
     var t=map[h];if(!t)return;
     e.preventDefault();show(t,a);
+  });
+  /* 예시 서류의 칸을 누르면 설명이 뜨는 팝업 (용어 팝업과 같은 창을 써요) */
+  function exOpen(el){
+    var keys=(el.getAttribute("data-ex")||"").split(/\s+/),html="",title="";
+    keys.forEach(function(k,i){
+      var ex=document.getElementById(k);if(!ex)return;
+      if(i===0)title=ex.getAttribute("data-t")||"";
+      else html+='<h4 style="margin:18px 0 6px;font-size:.95rem">'+esc(ex.getAttribute("data-t")||"")+'</h4>';
+      html+=ex.innerHTML;
+    });
+    if(!html)return;
+    show({id:title,custom:true,html:html},el);
+  }
+  document.addEventListener("click",function(e){
+    var el=e.target.closest(".sample [data-ex]");if(!el||e.target.closest("a"))return;
+    e.preventDefault();exOpen(el);
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.key!=="Enter"&&e.key!==" ")return;
+    var el=e.target.closest&&e.target.closest(".sample [data-ex]");if(!el)return;
+    e.preventDefault();exOpen(el);
   });
   load(function(){});
 })();
