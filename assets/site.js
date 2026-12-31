@@ -95,7 +95,10 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
     var ps=document.querySelectorAll(".path");
     /* 휴대폰 폭(720 미만)에서는 아이콘 줄을 키우지 않아 항상 한 줄로 둡니다. 공간을 아끼기 위해서입니다. */
     var phone=window.innerWidth<720;
-    for(var j=0;j<ps.length;j++){ps[j].style.zoom=phone?(z>1?String(1/z):""):(z>1.15?String(1.15/z):"");ps[j].classList.remove("big")}
+    for(var j=0;j<ps.length;j++){
+      /* 머리말 안의 아이콘 줄은 확대되지 않으므로 크기를 건드리지 않습니다(건드리면 오히려 작아집니다). 확대되는 본문 안의 줄만 조정합니다. */
+      var zoomed=ps[j].closest("main,footer");
+      ps[j].style.zoom=!zoomed?"":(phone?(z>1?String(1/z):""):(z>1.15?String(1.15/z):""));ps[j].classList.remove("big")}
     if(box){var bs=box.children;bs[0].disabled=cur===0;bs[1].disabled=cur===FS.levels.length-1}
   }
   var bar=document.querySelector(".bar");if(!bar){apply();return}
