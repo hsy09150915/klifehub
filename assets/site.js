@@ -84,6 +84,13 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
     window.__fsz=z;
     var els=document.querySelectorAll("main,footer");
     for(var i=0;i<els.length;i++)els[i].style.zoom=z===1?"":String(z);
+    /* 글자를 키워도 본문의 왼쪽 시작선이 머리말 로고와 같게 두고, 커진 글자는 오른쪽과 아래로 늘어나게 합니다.
+       (확대된 영역의 가로 폭을 1080px 기준으로 되돌려, 가운데 정렬 때문에 왼쪽으로 밀리는 것을 막습니다) */
+    var ws=document.querySelectorAll("main .wrap,footer .wrap");
+    for(var k=0;k<ws.length;k++){
+      if(z===1){ws[k].style.maxWidth="";ws[k].style.paddingLeft="";ws[k].style.paddingRight=""}
+      else{ws[k].style.maxWidth=(1080/z)+"px";ws[k].style.paddingLeft=ws[k].style.paddingRight=(20/z)+"px"}
+    }
     /* 아이콘 줄은 너무 커지면 화면을 넘으므로 1.15배까지만 */
     var ps=document.querySelectorAll(".path");
     /* 휴대폰 폭(720 미만)에서는 아이콘 줄을 키우지 않아 항상 한 줄로 둡니다. 공간을 아끼기 위해서입니다. */
