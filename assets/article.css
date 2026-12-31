@@ -12,7 +12,7 @@ h1{font-size:1.3rem;line-height:1.35;margin:40px 0 14px}
 h2{font-size:1.05rem;line-height:1.4;margin:72px 0 20px}
 p{margin:0 0 22px}
 .lead{font-size:.93rem}
-.premise{background:#eef4f2;border:1.5px solid #b9c9c5;border-left:5px solid var(--brand);border-radius:8px;padding:18px 20px;margin:0 0 8px}
+.premise{background:#eef4f2;border:1.5px solid #b9c9c5;border-left:5px solid var(--brand);border-radius:8px;padding:18px 20px;margin:28px 0 8px}
 .premise p{margin:0}
 .premise b{display:block;margin-bottom:4px;color:#174845}
 .src{font-size:.77rem;color:var(--sub);white-space:nowrap}
@@ -101,3 +101,5 @@ h5.sub2{margin:28px 0 12px;font-size:.98rem;line-height:1.5;color:#1f5f5b}
 .sample td[data-ex],.sample p[data-ex]:not(.stampline){cursor:pointer;text-decoration:underline dotted var(--brand);text-underline-offset:4px;text-decoration-thickness:2px}
 .sample span[data-ex]{cursor:pointer;text-decoration:underline dotted var(--brand);text-underline-offset:4px;text-decoration-thickness:2px}
 .sample tr[data-ex]:hover td,.sample tr[data-ex]:hover th{background:none}
+.st h4.sub.big{margin:40px 0 14px;padding:2px 0 2px 12px;border-left:4px solid var(--brand);font-size:1.08rem;line-height:1.45}
+.tbl.cmp th:first-child{width:28%}

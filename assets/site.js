@@ -2,7 +2,7 @@
    언어 추가: langs 에 한 줄 추가, soon 에 "준비 중" 문구 추가
    번역본 추가: pages 의 해당 글에 언어 코드와 파일 이름 추가
    각 페이지는 <select class="lang" data-lang-page="글이름"></select> 한 줄만 있으면 됩니다. */
-window.__GU=function(f){var M={"ko.html":__ROOT+"ko/","index.html":__ROOT+"en/","glossary-ko.html":__ROOT+"ko/glossary/","guide-stay-ko.html":__ROOT+"ko/housing/stay/","guide-lodging-ko.html":__ROOT+"ko/housing/lodging/","guide-agent-ko.html":__ROOT+"ko/housing/agent/","guide-house-ko.html":__ROOT+"ko/housing/house-types/","guide-docs-ko.html":__ROOT+"ko/housing/documents/","guide-contract-ko.html":__ROOT+"ko/housing/contract/","guide-report-ko.html":__ROOT+"ko/housing/report/","guide-app-ko.html":__ROOT+"ko/housing/apps/","cat-finding-ko.html":__ROOT+"ko/guides/finding/","cat-moving-ko.html":__ROOT+"ko/guides/moving/","cat-settling-ko.html":__ROOT+"ko/guides/settling/","cat-leaving-ko.html":__ROOT+"ko/guides/leaving/","cat-life-ko.html":__ROOT+"ko/guides/life/","cat-finding-en.html":__ROOT+"en/guides/finding/","cat-moving-en.html":__ROOT+"en/guides/moving/","cat-settling-en.html":__ROOT+"en/guides/settling/","cat-leaving-en.html":__ROOT+"en/guides/leaving/","cat-life-en.html":__ROOT+"en/guides/life/"};return M[f]||f};
+window.__GU=function(f){var M={"ko.html":__ROOT+"ko/","index.html":__ROOT+"en/","glossary-ko.html":__ROOT+"ko/glossary/","guide-stay-ko.html":__ROOT+"ko/housing/stay/","guide-lodging-ko.html":__ROOT+"ko/housing/lodging/","guide-agent-ko.html":__ROOT+"ko/housing/agent/","guide-house-ko.html":__ROOT+"ko/housing/house-types/","guide-docs-ko.html":__ROOT+"ko/housing/documents/","guide-contract-ko.html":__ROOT+"ko/housing/contract/","guide-report-ko.html":__ROOT+"ko/housing/report/","guide-deposit-ko.html":__ROOT+"ko/housing/deposit/","guide-app-ko.html":__ROOT+"ko/housing/apps/","cat-finding-ko.html":__ROOT+"ko/guides/finding/","cat-moving-ko.html":__ROOT+"ko/guides/moving/","cat-settling-ko.html":__ROOT+"ko/guides/settling/","cat-leaving-ko.html":__ROOT+"ko/guides/leaving/","cat-life-ko.html":__ROOT+"ko/guides/life/","cat-finding-en.html":__ROOT+"en/guides/finding/","cat-moving-en.html":__ROOT+"en/guides/moving/","cat-settling-en.html":__ROOT+"en/guides/settling/","cat-leaving-en.html":__ROOT+"en/guides/leaving/","cat-life-en.html":__ROOT+"en/guides/life/"};return M[f]||f};
 /* 글 정렬: 날짜(d)가 있는 글은 최신이 위, 날짜가 없는 글("준비 중")은 계획한 순서대로 그 아래 */
 window.__sortGuides=function(list){
   var a=list.filter(function(g){return g.d}),b=list.filter(function(g){return !g.d});
@@ -30,6 +30,7 @@ var SITE={
     docs:{ko:__ROOT+"ko/housing/documents/"},
     contract:{ko:__ROOT+"ko/housing/contract/"},
     report:{ko:__ROOT+"ko/housing/report/"},
+    deposit:{ko:__ROOT+"ko/housing/deposit/"},
     app:{ko:__ROOT+"ko/housing/apps/"},
     cat_finding:{ko:__ROOT+"ko/guides/finding/",en:__ROOT+"en/guides/finding/"},
     cat_moving:{ko:__ROOT+"ko/guides/moving/",en:__ROOT+"en/guides/moving/"},
@@ -120,7 +121,7 @@ var FS={levels:[100,115,130],label:{ko:["글자 작게","글자 크게"],en:["Sm
    +".glp h3{margin:0;font-size:1.05rem;line-height:1.4}"
    +".glp .x{flex:0 0 auto;width:44px;height:44px;margin:-8px -10px 0 0;border:0;background:none;color:#5b6670;cursor:pointer;display:flex;align-items:center;justify-content:center;border-radius:50%}"
    +".glp .x:hover{background:#f1efe9}.glp .x svg{width:22px;height:22px}"
-   +".glp .s{margin:0 0 16px;color:#5b6670;font-size:.86rem;line-height:1.65}"
+   +".glp .s{margin:0 0 16px;font-size:.93rem;line-height:1.65;font-weight:700}"
    +".glp p{margin:0 0 16px;font-size:.93rem}"
    +".glp .glt{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline dotted #1f5f5b;text-underline-offset:4px;text-decoration-thickness:2px}"
    +".glp .glt:hover{color:#1f5f5b}"
