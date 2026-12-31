@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://www.klifehub.kr/sitemap.xml
