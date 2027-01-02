@@ -28,12 +28,11 @@ a.ext{color:var(--brand);text-decoration:underline;text-underline-offset:3px;wor
 .box .pts{margin:0 0 22px}
 .lead2{margin:0 0 12px}
 .tbl{border:1.5px solid #b9c9c5;border-radius:var(--r);overflow:hidden;background:#fff;margin:0 0 12px;box-shadow:0 2px 8px rgba(23,72,69,.10)}
-.tbl table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.75}
-.tbl th,.tbl td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #d3dedb}
+.tbl table{width:100%;border-collapse:collapse;table-layout:auto;font-size:.86rem;line-height:1.75}
+.tbl th,.tbl td{overflow-wrap:anywhere;padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #d3dedb}
 .tbl tr:last-child td{border-bottom:0}
 .tbl th{background:#d9e6e3;font-size:.77rem;color:#174845;border-bottom:1.5px solid #b9c9c5}
-.tbl td:first-child{background:#eef4f2;width:38%;font-weight:700;border-right:1px solid #d3dedb}
-.tbl td:first-child{width:34%}
+.tbl td:first-child{background:#eef4f2;max-width:46%;font-weight:700;border-right:1px solid #d3dedb}
 .tbl .pts li{padding-left:18px}
 .tbl .pts li::before{left:3px;width:6px;height:6px}
 .tbl .pts{margin:0}
@@ -61,7 +60,6 @@ footer{background:#eef4f1;color:#33413f;padding:48px 0 84px;margin-top:80px;line
 .srcbox[open]>summary{margin-bottom:12px}
 .tbl.cmp table{line-height:1.6}
 .tbl.cmp th,.tbl.cmp td{padding:12px 12px}
-.tbl.cmp td:first-child{width:28%}
 .tbl.cmp .pts li{padding-left:0;margin-bottom:6px}
 .tbl.cmp .pts li::before{display:none}
 .sample{margin:0 0 14px;border:1.5px dashed #9fb3af;border-radius:var(--r);background:#fff;padding:14px 12px 6px;font-size:.8rem;line-height:1.6}
@@ -102,5 +100,4 @@ h5.sub2{margin:28px 0 12px;font-size:.98rem;line-height:1.5;color:#1f5f5b}
 .sample span[data-ex]{cursor:pointer;text-decoration:underline dotted var(--brand);text-underline-offset:4px;text-decoration-thickness:2px}
 .sample tr[data-ex]:hover td,.sample tr[data-ex]:hover th{background:none}
 .st h4.sub.big{margin:40px 0 14px;padding:2px 0 2px 12px;border-left:4px solid var(--brand);font-size:1.08rem;line-height:1.45}
-.tbl.cmp th:first-child{width:28%}
-.tbl.cmp.wide th:first-child,.tbl.cmp.wide td:first-child{width:44%;word-break:keep-all}
+.tbl.cmp.wide th:first-child,.tbl.cmp.wide td:first-child{word-break:keep-all}
